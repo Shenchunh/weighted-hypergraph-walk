@@ -1,0 +1,5 @@
+% net_line vertex gamma (1-based)
+1 1 4
+1 3 0.5
+3 4 10
+4 5 2

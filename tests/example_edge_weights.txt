@@ -1,0 +1,6 @@
+% w(e), one per net line of data/example.hgr
+1
+5
+2
+0.5
+3

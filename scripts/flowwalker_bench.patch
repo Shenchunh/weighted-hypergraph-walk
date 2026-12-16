@@ -1,0 +1,30 @@
+diff --git a/src/main.cu b/src/main.cu
+index c8dc901..dd45a87 100644
+--- a/src/main.cu
++++ b/src/main.cu
+@@ -42,6 +42,7 @@ DEFINE_string(b_file, "../res/bucket.csv", "degree bucket file");
+ 
+ DEFINE_int32(n, 4000, "sample size");
+ DEFINE_bool(seq, false, "start from 0 to n-1");
++DEFINE_int32(startmod, 0, "with --seq: start vertex = i mod startmod (benchmark patch)");
+ DEFINE_bool(all, false, "start from all nodes");
+ DEFINE_int32(d, 80, "depth");
+ 
+@@ -285,7 +286,7 @@ vtx_t* get_startpoints(graph* ginst, int sample_size) {
+ 
+     for (int i = 0; i < sample_size; i++) {
+       if (FLAGS_seq)
+-        start_points[i] = i;
++        start_points[i] = FLAGS_startmod > 0 ? i % FLAGS_startmod : i;
+       else
+         start_points[i] = rand_r(&local_seed) % num_node;
+       // start_points[i] = i;
+@@ -357,6 +358,8 @@ int main(int argc, char* argv[]) {
+                             sample_size, mode, schema, schema_len);
+   }
+ 
++  printf("FW_SAMPLE_TIME_MS %.4f\n", sample_time);  // benchmark patch
++
+   bool is_host = false;
+   if (FLAGS_batch) is_host = true;
+   if (FLAGS_printresult) {

@@ -1,0 +1,8 @@
+% Toy hypergraph: 5 hyperedges over 7 vertices, hMETIS header, 1-based ids.
+% Two loosely coupled triangles joined through vertices 3-4-5.
+5 7
+1 2 3
+2 4
+3 4 5
+5 6 7
+6 7
