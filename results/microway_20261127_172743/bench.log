@@ -1,0 +1,3050 @@
+=== ibm01 ee_walk trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 7.779 ms
+  CUDA event elapsed       : 7.766 ms
+  logical throughput (wall): 31.475 GSteps/s
+  logical throughput (evt) : 31.529 GSteps/s
+  recorded throughput      : 8.889 GRecords/s
+  walk budget              : 2.448e+08 steps
+  recorded on a 1-hop nbr  : 6.914e+07 (28.24%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 218366 / 218366 (100.00%)
+
+=== ibm01 ee_walk trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 7.758 ms
+  CUDA event elapsed       : 7.745 ms
+  logical throughput (wall): 31.557 GSteps/s
+  logical throughput (evt) : 31.614 GSteps/s
+  recorded throughput      : 8.912 GRecords/s
+  walk budget              : 2.448e+08 steps
+  recorded on a 1-hop nbr  : 6.914e+07 (28.24%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 218366 / 218366 (100.00%)
+
+=== ibm01 ee_walk trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 7.672 ms
+  CUDA event elapsed       : 7.661 ms
+  logical throughput (wall): 31.911 GSteps/s
+  logical throughput (evt) : 31.959 GSteps/s
+  recorded throughput      : 9.012 GRecords/s
+  walk budget              : 2.448e+08 steps
+  recorded on a 1-hop nbr  : 6.915e+07 (28.24%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 218366 / 218366 (100.00%)
+
+=== ibm01 ee_walk trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 7.788 ms
+  CUDA event elapsed       : 7.771 ms
+  logical throughput (wall): 31.437 GSteps/s
+  logical throughput (evt) : 31.508 GSteps/s
+  recorded throughput      : 8.876 GRecords/s
+  walk budget              : 2.448e+08 steps
+  recorded on a 1-hop nbr  : 6.913e+07 (28.23%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 218366 / 218366 (100.00%)
+
+=== ibm01 ee_walk trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 7.767 ms
+  CUDA event elapsed       : 7.743 ms
+  logical throughput (wall): 31.524 GSteps/s
+  logical throughput (evt) : 31.621 GSteps/s
+  recorded throughput      : 8.905 GRecords/s
+  walk budget              : 2.448e+08 steps
+  recorded on a 1-hop nbr  : 6.916e+07 (28.25%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 218366 / 218366 (100.00%)
+
+=== ibm01 wee_EE trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 0.92 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 12.451 ms
+  CUDA event elapsed       : 12.442 ms
+  logical throughput (evt) : 19.679 GSteps/s
+  recorded on a 1-hop nbr  : 6.913e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_EE trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.53 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 12.745 ms
+  CUDA event elapsed       : 12.729 ms
+  logical throughput (evt) : 19.234 GSteps/s
+  recorded on a 1-hop nbr  : 6.913e+07 (28.23%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_EE trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.10 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 12.534 ms
+  CUDA event elapsed       : 12.518 ms
+  logical throughput (evt) : 19.560 GSteps/s
+  recorded on a 1-hop nbr  : 6.915e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_EE trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 12.770 ms
+  CUDA event elapsed       : 12.742 ms
+  logical throughput (evt) : 19.215 GSteps/s
+  recorded on a 1-hop nbr  : 6.915e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_EE trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.10 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 12.504 ms
+  CUDA event elapsed       : 12.493 ms
+  logical throughput (evt) : 19.598 GSteps/s
+  recorded on a 1-hop nbr  : 6.914e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_WE_a1 trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.57 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 12.689 ms
+  CUDA event elapsed       : 12.667 ms
+  logical throughput (evt) : 19.328 GSteps/s
+  recorded on a 1-hop nbr  : 7.826e+07 (31.96%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_WE_a1 trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.71 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 12.773 ms
+  CUDA event elapsed       : 12.761 ms
+  logical throughput (evt) : 19.186 GSteps/s
+  recorded on a 1-hop nbr  : 7.827e+07 (31.97%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_WE_a1 trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 12.862 ms
+  CUDA event elapsed       : 12.850 ms
+  logical throughput (evt) : 19.054 GSteps/s
+  recorded on a 1-hop nbr  : 7.826e+07 (31.96%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_WE_a1 trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.46 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 12.676 ms
+  CUDA event elapsed       : 12.666 ms
+  logical throughput (evt) : 19.330 GSteps/s
+  recorded on a 1-hop nbr  : 7.829e+07 (31.98%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_WE_a1 trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.69 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 12.950 ms
+  CUDA event elapsed       : 12.921 ms
+  logical throughput (evt) : 18.950 GSteps/s
+  recorded on a 1-hop nbr  : 7.828e+07 (31.97%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_a-1 trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.57 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 10.918 ms
+  CUDA event elapsed       : 10.906 ms
+  logical throughput (evt) : 22.451 GSteps/s
+  recorded on a 1-hop nbr  : 7.954e+07 (32.49%)
+  neighbour pairs sampled  : 218058 / 218366
+
+=== ibm01 wee_a-1 trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.42 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 10.871 ms
+  CUDA event elapsed       : 10.852 ms
+  logical throughput (evt) : 22.561 GSteps/s
+  recorded on a 1-hop nbr  : 7.952e+07 (32.48%)
+  neighbour pairs sampled  : 218073 / 218366
+
+=== ibm01 wee_a-1 trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.67 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 10.879 ms
+  CUDA event elapsed       : 10.865 ms
+  logical throughput (evt) : 22.534 GSteps/s
+  recorded on a 1-hop nbr  : 7.955e+07 (32.49%)
+  neighbour pairs sampled  : 218066 / 218366
+
+=== ibm01 wee_a-1 trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.33 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 10.939 ms
+  CUDA event elapsed       : 10.915 ms
+  logical throughput (evt) : 22.431 GSteps/s
+  recorded on a 1-hop nbr  : 7.954e+07 (32.49%)
+  neighbour pairs sampled  : 218016 / 218366
+
+=== ibm01 wee_a-1 trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.41 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 10.871 ms
+  CUDA event elapsed       : 10.861 ms
+  logical throughput (evt) : 22.544 GSteps/s
+  recorded on a 1-hop nbr  : 7.954e+07 (32.49%)
+  neighbour pairs sampled  : 218074 / 218366
+
+=== ibm01 wee_hmetisw trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.33 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 12.688 ms
+  CUDA event elapsed       : 12.674 ms
+  logical throughput (evt) : 19.318 GSteps/s
+  recorded on a 1-hop nbr  : 6.913e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_hmetisw trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 0.97 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 12.485 ms
+  CUDA event elapsed       : 12.474 ms
+  logical throughput (evt) : 19.628 GSteps/s
+  recorded on a 1-hop nbr  : 6.913e+07 (28.23%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_hmetisw trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.30 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 12.606 ms
+  CUDA event elapsed       : 12.592 ms
+  logical throughput (evt) : 19.445 GSteps/s
+  recorded on a 1-hop nbr  : 6.915e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_hmetisw trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 0.97 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 12.464 ms
+  CUDA event elapsed       : 12.455 ms
+  logical throughput (evt) : 19.657 GSteps/s
+  recorded on a 1-hop nbr  : 6.915e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_hmetisw trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.39 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 12.775 ms
+  CUDA event elapsed       : 12.761 ms
+  logical throughput (evt) : 19.186 GSteps/s
+  recorded on a 1-hop nbr  : 6.914e+07 (28.24%)
+  neighbour pairs sampled  : 218366 / 218366
+
+=== ibm01 wee_edvw_deg1 trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 1.91 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 18.333 ms
+  CUDA event elapsed       : 18.323 ms
+  logical throughput (evt) : 13.363 GSteps/s
+  recorded on a 1-hop nbr  : 6.910e+07 (28.22%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 489679 (2.00e-03 of steps)
+
+=== ibm01 wee_edvw_deg1 trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.85 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 18.316 ms
+  CUDA event elapsed       : 18.305 ms
+  logical throughput (evt) : 13.375 GSteps/s
+  recorded on a 1-hop nbr  : 6.911e+07 (28.23%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 490192 (2.00e-03 of steps)
+
+=== ibm01 wee_edvw_deg1 trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.88 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 18.383 ms
+  CUDA event elapsed       : 18.370 ms
+  logical throughput (evt) : 13.328 GSteps/s
+  recorded on a 1-hop nbr  : 6.910e+07 (28.22%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 490543 (2.00e-03 of steps)
+
+=== ibm01 wee_edvw_deg1 trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.73 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 18.598 ms
+  CUDA event elapsed       : 18.584 ms
+  logical throughput (evt) : 13.174 GSteps/s
+  recorded on a 1-hop nbr  : 6.911e+07 (28.23%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 489806 (2.00e-03 of steps)
+
+=== ibm01 wee_edvw_deg1 trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.12 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 18.434 ms
+  CUDA event elapsed       : 18.420 ms
+  logical throughput (evt) : 13.292 GSteps/s
+  recorded on a 1-hop nbr  : 6.910e+07 (28.22%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 490076 (2.00e-03 of steps)
+
+=== ibm01 wee_edvw_deg-2_a1 trial 1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.80 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 18.483 ms
+  CUDA event elapsed       : 18.473 ms
+  logical throughput (evt) : 13.254 GSteps/s
+  recorded on a 1-hop nbr  : 7.903e+07 (32.28%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 2574670 (1.05e-02 of steps)
+
+=== ibm01 wee_edvw_deg-2_a1 trial 2
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 18.478 ms
+  CUDA event elapsed       : 18.467 ms
+  logical throughput (evt) : 13.258 GSteps/s
+  recorded on a 1-hop nbr  : 7.901e+07 (32.27%)
+  neighbour pairs sampled  : 218365 / 218366
+  exact-scan fallbacks     : 2573497 (1.05e-02 of steps)
+
+=== ibm01 wee_edvw_deg-2_a1 trial 3
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.51 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 18.485 ms
+  CUDA event elapsed       : 18.474 ms
+  logical throughput (evt) : 13.253 GSteps/s
+  recorded on a 1-hop nbr  : 7.904e+07 (32.28%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 2574998 (1.05e-02 of steps)
+
+=== ibm01 wee_edvw_deg-2_a1 trial 4
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.27 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 18.594 ms
+  CUDA event elapsed       : 18.573 ms
+  logical throughput (evt) : 13.183 GSteps/s
+  recorded on a 1-hop nbr  : 7.903e+07 (32.28%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 2572813 (1.05e-02 of steps)
+
+=== ibm01 wee_edvw_deg-2_a1 trial 5
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.80 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 18.480 ms
+  CUDA event elapsed       : 18.451 ms
+  logical throughput (evt) : 13.270 GSteps/s
+  recorded on a 1-hop nbr  : 7.902e+07 (32.28%)
+  neighbour pairs sampled  : 218366 / 218366
+  exact-scan fallbacks     : 2574224 (1.05e-02 of steps)
+
+=== ibm02 ee_walk trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 15.195 ms
+  CUDA event elapsed       : 15.179 ms
+  logical throughput (wall): 24.767 GSteps/s
+  logical throughput (evt) : 24.794 GSteps/s
+  recorded throughput      : 6.374 GRecords/s
+  walk budget              : 3.763e+08 steps
+  recorded on a 1-hop nbr  : 9.685e+07 (25.73%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 686817 / 686818 (100.00%)
+
+=== ibm02 ee_walk trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 14.949 ms
+  CUDA event elapsed       : 14.936 ms
+  logical throughput (wall): 25.176 GSteps/s
+  logical throughput (evt) : 25.197 GSteps/s
+  recorded throughput      : 6.479 GRecords/s
+  walk budget              : 3.763e+08 steps
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 686816 / 686818 (100.00%)
+
+=== ibm02 ee_walk trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 14.949 ms
+  CUDA event elapsed       : 14.935 ms
+  logical throughput (wall): 25.175 GSteps/s
+  logical throughput (evt) : 25.199 GSteps/s
+  recorded throughput      : 6.479 GRecords/s
+  walk budget              : 3.763e+08 steps
+  recorded on a 1-hop nbr  : 9.685e+07 (25.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 686818 / 686818 (100.00%)
+
+=== ibm02 ee_walk trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 14.921 ms
+  CUDA event elapsed       : 14.909 ms
+  logical throughput (wall): 25.222 GSteps/s
+  logical throughput (evt) : 25.242 GSteps/s
+  recorded throughput      : 6.491 GRecords/s
+  walk budget              : 3.763e+08 steps
+  recorded on a 1-hop nbr  : 9.685e+07 (25.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 686818 / 686818 (100.00%)
+
+=== ibm02 ee_walk trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 15.388 ms
+  CUDA event elapsed       : 15.368 ms
+  logical throughput (wall): 24.456 GSteps/s
+  logical throughput (evt) : 24.488 GSteps/s
+  recorded throughput      : 6.295 GRecords/s
+  walk budget              : 3.763e+08 steps
+  recorded on a 1-hop nbr  : 9.687e+07 (25.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 686818 / 686818 (100.00%)
+
+=== ibm02 wee_EE trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.61 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 23.259 ms
+  CUDA event elapsed       : 23.241 ms
+  logical throughput (evt) : 16.193 GSteps/s
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+  neighbour pairs sampled  : 686817 / 686818
+
+=== ibm02 wee_EE trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.38 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 22.842 ms
+  CUDA event elapsed       : 22.825 ms
+  logical throughput (evt) : 16.488 GSteps/s
+  recorded on a 1-hop nbr  : 9.685e+07 (25.74%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_EE trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 23.309 ms
+  CUDA event elapsed       : 23.295 ms
+  logical throughput (evt) : 16.155 GSteps/s
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+  neighbour pairs sampled  : 686817 / 686818
+
+=== ibm02 wee_EE trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.70 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 23.444 ms
+  CUDA event elapsed       : 23.427 ms
+  logical throughput (evt) : 16.064 GSteps/s
+  recorded on a 1-hop nbr  : 9.688e+07 (25.74%)
+  neighbour pairs sampled  : 686817 / 686818
+
+=== ibm02 wee_EE trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.90 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 22.904 ms
+  CUDA event elapsed       : 22.890 ms
+  logical throughput (evt) : 16.441 GSteps/s
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_WE_a1 trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.67 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 22.883 ms
+  CUDA event elapsed       : 22.863 ms
+  logical throughput (evt) : 16.461 GSteps/s
+  recorded on a 1-hop nbr  : 1.197e+08 (31.79%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_WE_a1 trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.55 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 22.753 ms
+  CUDA event elapsed       : 22.741 ms
+  logical throughput (evt) : 16.549 GSteps/s
+  recorded on a 1-hop nbr  : 1.196e+08 (31.79%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_WE_a1 trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.27 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 22.757 ms
+  CUDA event elapsed       : 22.745 ms
+  logical throughput (evt) : 16.546 GSteps/s
+  recorded on a 1-hop nbr  : 1.197e+08 (31.79%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_WE_a1 trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.70 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 22.864 ms
+  CUDA event elapsed       : 22.841 ms
+  logical throughput (evt) : 16.477 GSteps/s
+  recorded on a 1-hop nbr  : 1.197e+08 (31.80%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_WE_a1 trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.78 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 23.220 ms
+  CUDA event elapsed       : 23.207 ms
+  logical throughput (evt) : 16.217 GSteps/s
+  recorded on a 1-hop nbr  : 1.197e+08 (31.79%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_a-1 trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.79 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 20.739 ms
+  CUDA event elapsed       : 20.725 ms
+  logical throughput (evt) : 18.159 GSteps/s
+  recorded on a 1-hop nbr  : 1.120e+08 (29.77%)
+  neighbour pairs sampled  : 635078 / 686818
+
+=== ibm02 wee_a-1 trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.02 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 20.396 ms
+  CUDA event elapsed       : 20.386 ms
+  logical throughput (evt) : 18.461 GSteps/s
+  recorded on a 1-hop nbr  : 1.120e+08 (29.77%)
+  neighbour pairs sampled  : 635229 / 686818
+
+=== ibm02 wee_a-1 trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.61 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 20.502 ms
+  CUDA event elapsed       : 20.483 ms
+  logical throughput (evt) : 18.373 GSteps/s
+  recorded on a 1-hop nbr  : 1.120e+08 (29.77%)
+  neighbour pairs sampled  : 635562 / 686818
+
+=== ibm02 wee_a-1 trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.01 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 20.770 ms
+  CUDA event elapsed       : 20.743 ms
+  logical throughput (evt) : 18.143 GSteps/s
+  recorded on a 1-hop nbr  : 1.120e+08 (29.77%)
+  neighbour pairs sampled  : 634965 / 686818
+
+=== ibm02 wee_a-1 trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.47 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 20.504 ms
+  CUDA event elapsed       : 20.493 ms
+  logical throughput (evt) : 18.365 GSteps/s
+  recorded on a 1-hop nbr  : 1.120e+08 (29.77%)
+  neighbour pairs sampled  : 635104 / 686818
+
+=== ibm02 wee_hmetisw trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.31 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 22.843 ms
+  CUDA event elapsed       : 22.832 ms
+  logical throughput (evt) : 16.483 GSteps/s
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+  neighbour pairs sampled  : 686817 / 686818
+
+=== ibm02 wee_hmetisw trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.39 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 22.867 ms
+  CUDA event elapsed       : 22.856 ms
+  logical throughput (evt) : 16.466 GSteps/s
+  recorded on a 1-hop nbr  : 9.685e+07 (25.74%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_hmetisw trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.71 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 23.109 ms
+  CUDA event elapsed       : 23.095 ms
+  logical throughput (evt) : 16.295 GSteps/s
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+  neighbour pairs sampled  : 686817 / 686818
+
+=== ibm02 wee_hmetisw trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.25 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 23.363 ms
+  CUDA event elapsed       : 23.348 ms
+  logical throughput (evt) : 16.119 GSteps/s
+  recorded on a 1-hop nbr  : 9.688e+07 (25.74%)
+  neighbour pairs sampled  : 686817 / 686818
+
+=== ibm02 wee_hmetisw trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.33 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 22.981 ms
+  CUDA event elapsed       : 22.969 ms
+  logical throughput (evt) : 16.385 GSteps/s
+  recorded on a 1-hop nbr  : 9.686e+07 (25.74%)
+  neighbour pairs sampled  : 686818 / 686818
+
+=== ibm02 wee_edvw_deg1 trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.91 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 32.237 ms
+  CUDA event elapsed       : 32.224 ms
+  logical throughput (evt) : 11.679 GSteps/s
+  recorded on a 1-hop nbr  : 9.601e+07 (25.51%)
+  neighbour pairs sampled  : 685787 / 686818
+  exact-scan fallbacks     : 549653 (1.46e-03 of steps)
+
+=== ibm02 wee_edvw_deg1 trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.69 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 32.558 ms
+  CUDA event elapsed       : 32.544 ms
+  logical throughput (evt) : 11.564 GSteps/s
+  recorded on a 1-hop nbr  : 9.599e+07 (25.51%)
+  neighbour pairs sampled  : 685746 / 686818
+  exact-scan fallbacks     : 549824 (1.46e-03 of steps)
+
+=== ibm02 wee_edvw_deg1 trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 8.34 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 32.772 ms
+  CUDA event elapsed       : 32.755 ms
+  logical throughput (evt) : 11.489 GSteps/s
+  recorded on a 1-hop nbr  : 9.600e+07 (25.51%)
+  neighbour pairs sampled  : 685750 / 686818
+  exact-scan fallbacks     : 549864 (1.46e-03 of steps)
+
+=== ibm02 wee_edvw_deg1 trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 8.55 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 32.671 ms
+  CUDA event elapsed       : 32.654 ms
+  logical throughput (evt) : 11.525 GSteps/s
+  recorded on a 1-hop nbr  : 9.600e+07 (25.51%)
+  neighbour pairs sampled  : 685762 / 686818
+  exact-scan fallbacks     : 549960 (1.46e-03 of steps)
+
+=== ibm02 wee_edvw_deg1 trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.11 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 32.865 ms
+  CUDA event elapsed       : 32.852 ms
+  logical throughput (evt) : 11.456 GSteps/s
+  recorded on a 1-hop nbr  : 9.601e+07 (25.51%)
+  neighbour pairs sampled  : 685749 / 686818
+  exact-scan fallbacks     : 548969 (1.46e-03 of steps)
+
+=== ibm02 wee_edvw_deg-2_a1 trial 1
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 30.065 ms
+  CUDA event elapsed       : 30.053 ms
+  logical throughput (evt) : 12.523 GSteps/s
+  recorded on a 1-hop nbr  : 1.280e+08 (34.02%)
+  neighbour pairs sampled  : 686597 / 686818
+  exact-scan fallbacks     : 1560635 (4.15e-03 of steps)
+
+=== ibm02 wee_edvw_deg-2_a1 trial 2
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.73 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 30.028 ms
+  CUDA event elapsed       : 30.010 ms
+  logical throughput (evt) : 12.541 GSteps/s
+  recorded on a 1-hop nbr  : 1.280e+08 (34.02%)
+  neighbour pairs sampled  : 686596 / 686818
+  exact-scan fallbacks     : 1564793 (4.16e-03 of steps)
+
+=== ibm02 wee_edvw_deg-2_a1 trial 3
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 9.20 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 29.643 ms
+  CUDA event elapsed       : 29.631 ms
+  logical throughput (evt) : 12.701 GSteps/s
+  recorded on a 1-hop nbr  : 1.280e+08 (34.02%)
+  neighbour pairs sampled  : 686595 / 686818
+  exact-scan fallbacks     : 1562960 (4.15e-03 of steps)
+
+=== ibm02 wee_edvw_deg-2_a1 trial 4
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 10.81 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 29.962 ms
+  CUDA event elapsed       : 29.951 ms
+  logical throughput (evt) : 12.565 GSteps/s
+  recorded on a 1-hop nbr  : 1.281e+08 (34.03%)
+  neighbour pairs sampled  : 686575 / 686818
+  exact-scan fallbacks     : 1563585 (4.15e-03 of steps)
+
+=== ibm02 wee_edvw_deg-2_a1 trial 5
+Loading data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.25 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 30.362 ms
+  CUDA event elapsed       : 30.348 ms
+  logical throughput (evt) : 12.401 GSteps/s
+  recorded on a 1-hop nbr  : 1.280e+08 (34.02%)
+  neighbour pairs sampled  : 686609 / 686818
+  exact-scan fallbacks     : 1563217 (4.15e-03 of steps)
+
+=== ibm03 ee_walk trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 18.427 ms
+  CUDA event elapsed       : 18.410 ms
+  logical throughput (wall): 24.107 GSteps/s
+  logical throughput (evt) : 24.129 GSteps/s
+  recorded throughput      : 6.227 GRecords/s
+  walk budget              : 4.442e+08 steps
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 412136 / 412138 (100.00%)
+
+=== ibm03 ee_walk trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 18.295 ms
+  CUDA event elapsed       : 18.279 ms
+  logical throughput (wall): 24.280 GSteps/s
+  logical throughput (evt) : 24.302 GSteps/s
+  recorded throughput      : 6.272 GRecords/s
+  walk budget              : 4.442e+08 steps
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 412133 / 412138 (100.00%)
+
+=== ibm03 ee_walk trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 18.272 ms
+  CUDA event elapsed       : 18.259 ms
+  logical throughput (wall): 24.311 GSteps/s
+  logical throughput (evt) : 24.328 GSteps/s
+  recorded throughput      : 6.280 GRecords/s
+  walk budget              : 4.442e+08 steps
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 412136 / 412138 (100.00%)
+
+=== ibm03 ee_walk trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 18.279 ms
+  CUDA event elapsed       : 18.260 ms
+  logical throughput (wall): 24.302 GSteps/s
+  logical throughput (evt) : 24.327 GSteps/s
+  recorded throughput      : 6.278 GRecords/s
+  walk budget              : 4.442e+08 steps
+  recorded on a 1-hop nbr  : 1.148e+08 (25.83%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 412135 / 412138 (100.00%)
+
+=== ibm03 ee_walk trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 18.481 ms
+  CUDA event elapsed       : 18.459 ms
+  logical throughput (wall): 24.036 GSteps/s
+  logical throughput (evt) : 24.065 GSteps/s
+  recorded throughput      : 6.210 GRecords/s
+  walk budget              : 4.442e+08 steps
+  recorded on a 1-hop nbr  : 1.148e+08 (25.83%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 412135 / 412138 (100.00%)
+
+=== ibm03 wee_EE trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.51 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 27.663 ms
+  CUDA event elapsed       : 27.646 ms
+  logical throughput (evt) : 16.068 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412136 / 412138
+
+=== ibm03 wee_EE trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.90 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 27.242 ms
+  CUDA event elapsed       : 27.232 ms
+  logical throughput (evt) : 16.312 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412134 / 412138
+
+=== ibm03 wee_EE trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.43 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 27.256 ms
+  CUDA event elapsed       : 27.244 ms
+  logical throughput (evt) : 16.305 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412132 / 412138
+
+=== ibm03 wee_EE trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.89 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 27.309 ms
+  CUDA event elapsed       : 27.295 ms
+  logical throughput (evt) : 16.275 GSteps/s
+  recorded on a 1-hop nbr  : 1.148e+08 (25.84%)
+  neighbour pairs sampled  : 412136 / 412138
+
+=== ibm03 wee_EE trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.08 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 27.378 ms
+  CUDA event elapsed       : 27.364 ms
+  logical throughput (evt) : 16.233 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412137 / 412138
+
+=== ibm03 wee_WE_a1 trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.47 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 27.917 ms
+  CUDA event elapsed       : 27.905 ms
+  logical throughput (evt) : 15.919 GSteps/s
+  recorded on a 1-hop nbr  : 1.259e+08 (28.34%)
+  neighbour pairs sampled  : 412138 / 412138
+
+=== ibm03 wee_WE_a1 trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.47 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 28.103 ms
+  CUDA event elapsed       : 28.093 ms
+  logical throughput (evt) : 15.812 GSteps/s
+  recorded on a 1-hop nbr  : 1.259e+08 (28.34%)
+  neighbour pairs sampled  : 412138 / 412138
+
+=== ibm03 wee_WE_a1 trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.65 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 28.092 ms
+  CUDA event elapsed       : 28.082 ms
+  logical throughput (evt) : 15.819 GSteps/s
+  recorded on a 1-hop nbr  : 1.259e+08 (28.35%)
+  neighbour pairs sampled  : 412138 / 412138
+
+=== ibm03 wee_WE_a1 trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 28.227 ms
+  CUDA event elapsed       : 28.216 ms
+  logical throughput (evt) : 15.743 GSteps/s
+  recorded on a 1-hop nbr  : 1.259e+08 (28.35%)
+  neighbour pairs sampled  : 412138 / 412138
+
+=== ibm03 wee_WE_a1 trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.78 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 28.122 ms
+  CUDA event elapsed       : 28.107 ms
+  logical throughput (evt) : 15.805 GSteps/s
+  recorded on a 1-hop nbr  : 1.259e+08 (28.35%)
+  neighbour pairs sampled  : 412138 / 412138
+
+=== ibm03 wee_a-1 trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.71 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 23.849 ms
+  CUDA event elapsed       : 23.827 ms
+  logical throughput (evt) : 18.643 GSteps/s
+  recorded on a 1-hop nbr  : 1.347e+08 (30.32%)
+  neighbour pairs sampled  : 410368 / 412138
+
+=== ibm03 wee_a-1 trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.25 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 23.797 ms
+  CUDA event elapsed       : 23.784 ms
+  logical throughput (evt) : 18.677 GSteps/s
+  recorded on a 1-hop nbr  : 1.347e+08 (30.32%)
+  neighbour pairs sampled  : 410416 / 412138
+
+=== ibm03 wee_a-1 trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.08 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 23.874 ms
+  CUDA event elapsed       : 23.859 ms
+  logical throughput (evt) : 18.618 GSteps/s
+  recorded on a 1-hop nbr  : 1.347e+08 (30.33%)
+  neighbour pairs sampled  : 410418 / 412138
+
+=== ibm03 wee_a-1 trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.76 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 23.827 ms
+  CUDA event elapsed       : 23.811 ms
+  logical throughput (evt) : 18.656 GSteps/s
+  recorded on a 1-hop nbr  : 1.347e+08 (30.32%)
+  neighbour pairs sampled  : 410418 / 412138
+
+=== ibm03 wee_a-1 trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.92 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 23.755 ms
+  CUDA event elapsed       : 23.743 ms
+  logical throughput (evt) : 18.709 GSteps/s
+  recorded on a 1-hop nbr  : 1.347e+08 (30.32%)
+  neighbour pairs sampled  : 410491 / 412138
+
+=== ibm03 wee_hmetisw trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.56 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 27.302 ms
+  CUDA event elapsed       : 27.288 ms
+  logical throughput (evt) : 16.278 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412136 / 412138
+
+=== ibm03 wee_hmetisw trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.61 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 27.377 ms
+  CUDA event elapsed       : 27.362 ms
+  logical throughput (evt) : 16.235 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412134 / 412138
+
+=== ibm03 wee_hmetisw trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.34 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 27.820 ms
+  CUDA event elapsed       : 27.803 ms
+  logical throughput (evt) : 15.977 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412132 / 412138
+
+=== ibm03 wee_hmetisw trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.17 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 27.569 ms
+  CUDA event elapsed       : 27.556 ms
+  logical throughput (evt) : 16.120 GSteps/s
+  recorded on a 1-hop nbr  : 1.148e+08 (25.84%)
+  neighbour pairs sampled  : 412136 / 412138
+
+=== ibm03 wee_hmetisw trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 27.346 ms
+  CUDA event elapsed       : 27.336 ms
+  logical throughput (evt) : 16.250 GSteps/s
+  recorded on a 1-hop nbr  : 1.147e+08 (25.83%)
+  neighbour pairs sampled  : 412137 / 412138
+
+=== ibm03 wee_edvw_deg1 trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.84 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 43.204 ms
+  CUDA event elapsed       : 43.195 ms
+  logical throughput (evt) : 10.284 GSteps/s
+  recorded on a 1-hop nbr  : 1.144e+08 (25.76%)
+  neighbour pairs sampled  : 411992 / 412138
+  exact-scan fallbacks     : 4043594 (9.10e-03 of steps)
+
+=== ibm03 wee_edvw_deg1 trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.61 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 44.634 ms
+  CUDA event elapsed       : 44.616 ms
+  logical throughput (evt) : 9.956 GSteps/s
+  recorded on a 1-hop nbr  : 1.144e+08 (25.76%)
+  neighbour pairs sampled  : 411965 / 412138
+  exact-scan fallbacks     : 4044404 (9.10e-03 of steps)
+
+=== ibm03 wee_edvw_deg1 trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.12 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 43.992 ms
+  CUDA event elapsed       : 43.982 ms
+  logical throughput (evt) : 10.100 GSteps/s
+  recorded on a 1-hop nbr  : 1.144e+08 (25.76%)
+  neighbour pairs sampled  : 411988 / 412138
+  exact-scan fallbacks     : 4043457 (9.10e-03 of steps)
+
+=== ibm03 wee_edvw_deg1 trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.71 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 44.253 ms
+  CUDA event elapsed       : 44.238 ms
+  logical throughput (evt) : 10.041 GSteps/s
+  recorded on a 1-hop nbr  : 1.144e+08 (25.76%)
+  neighbour pairs sampled  : 411974 / 412138
+  exact-scan fallbacks     : 4042884 (9.10e-03 of steps)
+
+=== ibm03 wee_edvw_deg1 trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 5.30 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 44.074 ms
+  CUDA event elapsed       : 44.061 ms
+  logical throughput (evt) : 10.082 GSteps/s
+  recorded on a 1-hop nbr  : 1.144e+08 (25.76%)
+  neighbour pairs sampled  : 411991 / 412138
+  exact-scan fallbacks     : 4043527 (9.10e-03 of steps)
+
+=== ibm03 wee_edvw_deg-2_a1 trial 1
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.01 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 39.888 ms
+  CUDA event elapsed       : 39.873 ms
+  logical throughput (evt) : 11.141 GSteps/s
+  recorded on a 1-hop nbr  : 1.321e+08 (29.75%)
+  neighbour pairs sampled  : 411873 / 412138
+  exact-scan fallbacks     : 6455095 (1.45e-02 of steps)
+
+=== ibm03 wee_edvw_deg-2_a1 trial 2
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.48 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 40.775 ms
+  CUDA event elapsed       : 40.762 ms
+  logical throughput (evt) : 10.898 GSteps/s
+  recorded on a 1-hop nbr  : 1.321e+08 (29.75%)
+  neighbour pairs sampled  : 411902 / 412138
+  exact-scan fallbacks     : 6455308 (1.45e-02 of steps)
+
+=== ibm03 wee_edvw_deg-2_a1 trial 3
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 8.85 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 40.745 ms
+  CUDA event elapsed       : 40.727 ms
+  logical throughput (evt) : 10.907 GSteps/s
+  recorded on a 1-hop nbr  : 1.321e+08 (29.75%)
+  neighbour pairs sampled  : 411886 / 412138
+  exact-scan fallbacks     : 6455247 (1.45e-02 of steps)
+
+=== ibm03 wee_edvw_deg-2_a1 trial 4
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.60 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 40.781 ms
+  CUDA event elapsed       : 40.770 ms
+  logical throughput (evt) : 10.895 GSteps/s
+  recorded on a 1-hop nbr  : 1.322e+08 (29.75%)
+  neighbour pairs sampled  : 411901 / 412138
+  exact-scan fallbacks     : 6453406 (1.45e-02 of steps)
+
+=== ibm03 wee_edvw_deg-2_a1 trial 5
+Loading data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 7.64 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 40.523 ms
+  CUDA event elapsed       : 40.511 ms
+  logical throughput (evt) : 10.965 GSteps/s
+  recorded on a 1-hop nbr  : 1.321e+08 (29.75%)
+  neighbour pairs sampled  : 411873 / 412138
+  exact-scan fallbacks     : 6455646 (1.45e-02 of steps)
+
+=== Titan01 ee_walk trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 80.806 ms
+  CUDA event elapsed       : 80.789 ms
+  logical throughput (wall): 22.347 GSteps/s
+  logical throughput (evt) : 22.351 GSteps/s
+  recorded throughput      : 4.407 GRecords/s
+  walk budget              : 1.806e+09 steps
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1230555 / 1230904 (99.97%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ee_walk trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 80.362 ms
+  CUDA event elapsed       : 80.354 ms
+  logical throughput (wall): 22.470 GSteps/s
+  logical throughput (evt) : 22.473 GSteps/s
+  recorded throughput      : 4.432 GRecords/s
+  walk budget              : 1.806e+09 steps
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1230564 / 1230904 (99.97%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ee_walk trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 81.221 ms
+  CUDA event elapsed       : 81.205 ms
+  logical throughput (wall): 22.233 GSteps/s
+  logical throughput (evt) : 22.237 GSteps/s
+  recorded throughput      : 4.385 GRecords/s
+  walk budget              : 1.806e+09 steps
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1230589 / 1230904 (99.97%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ee_walk trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 80.692 ms
+  CUDA event elapsed       : 80.676 ms
+  logical throughput (wall): 22.378 GSteps/s
+  logical throughput (evt) : 22.383 GSteps/s
+  recorded throughput      : 4.414 GRecords/s
+  walk budget              : 1.806e+09 steps
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1230565 / 1230904 (99.97%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ee_walk trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 80.730 ms
+  CUDA event elapsed       : 80.718 ms
+  logical throughput (wall): 22.368 GSteps/s
+  logical throughput (evt) : 22.371 GSteps/s
+  recorded throughput      : 4.412 GRecords/s
+  walk budget              : 1.806e+09 steps
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1230559 / 1230904 (99.97%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 wee_EE trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.40 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 118.130 ms
+  CUDA event elapsed       : 118.119 ms
+  logical throughput (evt) : 15.288 GSteps/s
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+  neighbour pairs sampled  : 1230563 / 1230904
+
+=== Titan01 wee_EE trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 16.04 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 117.872 ms
+  CUDA event elapsed       : 117.861 ms
+  logical throughput (evt) : 15.321 GSteps/s
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+  neighbour pairs sampled  : 1230573 / 1230904
+
+=== Titan01 wee_EE trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.40 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 119.090 ms
+  CUDA event elapsed       : 119.071 ms
+  logical throughput (evt) : 15.165 GSteps/s
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+  neighbour pairs sampled  : 1230580 / 1230904
+
+=== Titan01 wee_EE trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 117.324 ms
+  CUDA event elapsed       : 117.313 ms
+  logical throughput (evt) : 15.393 GSteps/s
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+  neighbour pairs sampled  : 1230574 / 1230904
+
+=== Titan01 wee_EE trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.30 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 117.815 ms
+  CUDA event elapsed       : 117.802 ms
+  logical throughput (evt) : 15.329 GSteps/s
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+  neighbour pairs sampled  : 1230602 / 1230904
+
+=== Titan01 wee_WE_a1 trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 125.796 ms
+  CUDA event elapsed       : 125.786 ms
+  logical throughput (evt) : 14.356 GSteps/s
+  recorded on a 1-hop nbr  : 2.149e+08 (11.90%)
+  neighbour pairs sampled  : 823136 / 1230904
+
+=== Titan01 wee_WE_a1 trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 16.60 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 125.225 ms
+  CUDA event elapsed       : 125.214 ms
+  logical throughput (evt) : 14.421 GSteps/s
+  recorded on a 1-hop nbr  : 2.149e+08 (11.90%)
+  neighbour pairs sampled  : 822462 / 1230904
+
+=== Titan01 wee_WE_a1 trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 10.03 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 125.151 ms
+  CUDA event elapsed       : 125.135 ms
+  logical throughput (evt) : 14.430 GSteps/s
+  recorded on a 1-hop nbr  : 2.149e+08 (11.90%)
+  neighbour pairs sampled  : 823183 / 1230904
+
+=== Titan01 wee_WE_a1 trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 13.84 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 125.339 ms
+  CUDA event elapsed       : 125.330 ms
+  logical throughput (evt) : 14.408 GSteps/s
+  recorded on a 1-hop nbr  : 2.149e+08 (11.90%)
+  neighbour pairs sampled  : 823627 / 1230904
+
+=== Titan01 wee_WE_a1 trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.16 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 126.182 ms
+  CUDA event elapsed       : 126.153 ms
+  logical throughput (evt) : 14.314 GSteps/s
+  recorded on a 1-hop nbr  : 2.149e+08 (11.90%)
+  neighbour pairs sampled  : 822254 / 1230904
+
+=== Titan01 wee_a-1 trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 14.02 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 61.213 ms
+  CUDA event elapsed       : 61.201 ms
+  logical throughput (evt) : 29.506 GSteps/s
+  recorded on a 1-hop nbr  : 5.529e+08 (30.62%)
+  neighbour pairs sampled  : 1024702 / 1230904
+
+=== Titan01 wee_a-1 trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 22.29 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 62.917 ms
+  CUDA event elapsed       : 62.903 ms
+  logical throughput (evt) : 28.707 GSteps/s
+  recorded on a 1-hop nbr  : 5.529e+08 (30.62%)
+  neighbour pairs sampled  : 1025061 / 1230904
+
+=== Titan01 wee_a-1 trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 16.46 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 61.484 ms
+  CUDA event elapsed       : 61.472 ms
+  logical throughput (evt) : 29.375 GSteps/s
+  recorded on a 1-hop nbr  : 5.529e+08 (30.62%)
+  neighbour pairs sampled  : 1025133 / 1230904
+
+=== Titan01 wee_a-1 trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 14.54 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 59.793 ms
+  CUDA event elapsed       : 59.768 ms
+  logical throughput (evt) : 30.213 GSteps/s
+  recorded on a 1-hop nbr  : 5.529e+08 (30.62%)
+  neighbour pairs sampled  : 1025101 / 1230904
+
+=== Titan01 wee_a-1 trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.34 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 58.969 ms
+  CUDA event elapsed       : 58.957 ms
+  logical throughput (evt) : 30.629 GSteps/s
+  recorded on a 1-hop nbr  : 5.529e+08 (30.62%)
+  neighbour pairs sampled  : 1024874 / 1230904
+
+=== Titan01 wee_hmetisw trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.39 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 117.404 ms
+  CUDA event elapsed       : 117.393 ms
+  logical throughput (evt) : 15.382 GSteps/s
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+  neighbour pairs sampled  : 1230563 / 1230904
+
+=== Titan01 wee_hmetisw trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.01 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 118.427 ms
+  CUDA event elapsed       : 118.415 ms
+  logical throughput (evt) : 15.249 GSteps/s
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+  neighbour pairs sampled  : 1230573 / 1230904
+
+=== Titan01 wee_hmetisw trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.10 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 117.421 ms
+  CUDA event elapsed       : 117.411 ms
+  logical throughput (evt) : 15.380 GSteps/s
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+  neighbour pairs sampled  : 1230580 / 1230904
+
+=== Titan01 wee_hmetisw trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 117.789 ms
+  CUDA event elapsed       : 117.759 ms
+  logical throughput (evt) : 15.334 GSteps/s
+  recorded on a 1-hop nbr  : 3.562e+08 (19.72%)
+  neighbour pairs sampled  : 1230574 / 1230904
+
+=== Titan01 wee_hmetisw trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 17.16 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 118.487 ms
+  CUDA event elapsed       : 118.473 ms
+  logical throughput (evt) : 15.242 GSteps/s
+  recorded on a 1-hop nbr  : 3.561e+08 (19.72%)
+  neighbour pairs sampled  : 1230602 / 1230904
+
+=== Titan01 wee_edvw_deg1 trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 24.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 245.425 ms
+  CUDA event elapsed       : 245.413 ms
+  logical throughput (evt) : 7.358 GSteps/s
+  recorded on a 1-hop nbr  : 3.608e+08 (19.98%)
+  neighbour pairs sampled  : 1228148 / 1230904
+  exact-scan fallbacks     : 1304770 (7.23e-04 of steps)
+
+=== Titan01 wee_edvw_deg1 trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 34.89 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 246.280 ms
+  CUDA event elapsed       : 246.266 ms
+  logical throughput (evt) : 7.333 GSteps/s
+  recorded on a 1-hop nbr  : 3.609e+08 (19.98%)
+  neighbour pairs sampled  : 1228091 / 1230904
+  exact-scan fallbacks     : 1305782 (7.23e-04 of steps)
+
+=== Titan01 wee_edvw_deg1 trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 17.91 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 245.424 ms
+  CUDA event elapsed       : 245.415 ms
+  logical throughput (evt) : 7.358 GSteps/s
+  recorded on a 1-hop nbr  : 3.608e+08 (19.98%)
+  neighbour pairs sampled  : 1228083 / 1230904
+  exact-scan fallbacks     : 1307617 (7.24e-04 of steps)
+
+=== Titan01 wee_edvw_deg1 trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 21.08 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 245.773 ms
+  CUDA event elapsed       : 245.763 ms
+  logical throughput (evt) : 7.348 GSteps/s
+  recorded on a 1-hop nbr  : 3.609e+08 (19.98%)
+  neighbour pairs sampled  : 1228022 / 1230904
+  exact-scan fallbacks     : 1305190 (7.23e-04 of steps)
+
+=== Titan01 wee_edvw_deg1 trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 56.37 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 246.279 ms
+  CUDA event elapsed       : 246.267 ms
+  logical throughput (evt) : 7.333 GSteps/s
+  recorded on a 1-hop nbr  : 3.608e+08 (19.98%)
+  neighbour pairs sampled  : 1228193 / 1230904
+  exact-scan fallbacks     : 1304606 (7.22e-04 of steps)
+
+=== Titan01 wee_edvw_deg-2_a1 trial 1
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 21.95 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 171.058 ms
+  CUDA event elapsed       : 171.047 ms
+  logical throughput (evt) : 10.557 GSteps/s
+  recorded on a 1-hop nbr  : 1.902e+08 (10.53%)
+  neighbour pairs sampled  : 785191 / 1230904
+  exact-scan fallbacks     : 1619502 (8.97e-04 of steps)
+
+=== Titan01 wee_edvw_deg-2_a1 trial 2
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 33.24 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 172.537 ms
+  CUDA event elapsed       : 172.524 ms
+  logical throughput (evt) : 10.467 GSteps/s
+  recorded on a 1-hop nbr  : 1.902e+08 (10.53%)
+  neighbour pairs sampled  : 785113 / 1230904
+  exact-scan fallbacks     : 1622321 (8.98e-04 of steps)
+
+=== Titan01 wee_edvw_deg-2_a1 trial 3
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 25.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 170.820 ms
+  CUDA event elapsed       : 170.798 ms
+  logical throughput (evt) : 10.572 GSteps/s
+  recorded on a 1-hop nbr  : 1.902e+08 (10.53%)
+  neighbour pairs sampled  : 784716 / 1230904
+  exact-scan fallbacks     : 1623519 (8.99e-04 of steps)
+
+=== Titan01 wee_edvw_deg-2_a1 trial 4
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 21.97 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 171.059 ms
+  CUDA event elapsed       : 171.027 ms
+  logical throughput (evt) : 10.558 GSteps/s
+  recorded on a 1-hop nbr  : 1.902e+08 (10.53%)
+  neighbour pairs sampled  : 785080 / 1230904
+  exact-scan fallbacks     : 1621410 (8.98e-04 of steps)
+
+=== Titan01 wee_edvw_deg-2_a1 trial 5
+Loading data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 45.91 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 172.148 ms
+  CUDA event elapsed       : 172.133 ms
+  logical throughput (evt) : 10.491 GSteps/s
+  recorded on a 1-hop nbr  : 1.902e+08 (10.53%)
+  neighbour pairs sampled  : 784692 / 1230904
+  exact-scan fallbacks     : 1623144 (8.99e-04 of steps)
+
+=== Titan02 ee_walk trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511
+  27 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1378030
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 85.026 ms
+  CUDA event elapsed       : 85.014 ms
+  logical throughput (wall): 20.840 GSteps/s
+  logical throughput (evt) : 20.843 GSteps/s
+  recorded throughput      : 3.541 GRecords/s
+  walk budget              : 1.772e+09 steps
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1377515 / 1378030 (99.96%)
+  vertices with no recorded visit: 3 (0.003%)
+
+=== Titan02 ee_walk trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511
+  27 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1378030
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 84.722 ms
+  CUDA event elapsed       : 84.712 ms
+  logical throughput (wall): 20.915 GSteps/s
+  logical throughput (evt) : 20.918 GSteps/s
+  recorded throughput      : 3.554 GRecords/s
+  walk budget              : 1.772e+09 steps
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1377483 / 1378030 (99.96%)
+  vertices with no recorded visit: 3 (0.003%)
+
+=== Titan02 ee_walk trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511
+  27 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1378030
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 84.998 ms
+  CUDA event elapsed       : 84.986 ms
+  logical throughput (wall): 20.847 GSteps/s
+  logical throughput (evt) : 20.850 GSteps/s
+  recorded throughput      : 3.542 GRecords/s
+  walk budget              : 1.772e+09 steps
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1377506 / 1378030 (99.96%)
+  vertices with no recorded visit: 3 (0.003%)
+
+=== Titan02 ee_walk trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511
+  27 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1378030
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 85.172 ms
+  CUDA event elapsed       : 85.159 ms
+  logical throughput (wall): 20.805 GSteps/s
+  logical throughput (evt) : 20.808 GSteps/s
+  recorded throughput      : 3.535 GRecords/s
+  walk budget              : 1.772e+09 steps
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1377552 / 1378030 (99.97%)
+  vertices with no recorded visit: 3 (0.003%)
+
+=== Titan02 ee_walk trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511
+  27 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1378030
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 84.891 ms
+  CUDA event elapsed       : 84.877 ms
+  logical throughput (wall): 20.873 GSteps/s
+  logical throughput (evt) : 20.877 GSteps/s
+  recorded throughput      : 3.547 GRecords/s
+  walk budget              : 1.772e+09 steps
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1377510 / 1378030 (99.96%)
+  vertices with no recorded visit: 3 (0.003%)
+
+=== Titan02 wee_EE trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.41 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 135.265 ms
+  CUDA event elapsed       : 135.246 ms
+  logical throughput (evt) : 13.102 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377493 / 1378030
+
+=== Titan02 wee_EE trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.70 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 135.881 ms
+  CUDA event elapsed       : 135.870 ms
+  logical throughput (evt) : 13.042 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377498 / 1378030
+
+=== Titan02 wee_EE trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.27 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 135.473 ms
+  CUDA event elapsed       : 135.463 ms
+  logical throughput (evt) : 13.081 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377519 / 1378030
+
+=== Titan02 wee_EE trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.58 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 135.510 ms
+  CUDA event elapsed       : 135.499 ms
+  logical throughput (evt) : 13.077 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377486 / 1378030
+
+=== Titan02 wee_EE trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.73 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 135.515 ms
+  CUDA event elapsed       : 135.502 ms
+  logical throughput (evt) : 13.077 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377505 / 1378030
+
+=== Titan02 wee_WE_a1 trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 18.64 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 133.050 ms
+  CUDA event elapsed       : 133.036 ms
+  logical throughput (evt) : 13.319 GSteps/s
+  recorded on a 1-hop nbr  : 1.661e+08 (9.37%)
+  neighbour pairs sampled  : 876748 / 1378030
+
+=== Titan02 wee_WE_a1 trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 17.03 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 133.868 ms
+  CUDA event elapsed       : 133.850 ms
+  logical throughput (evt) : 13.238 GSteps/s
+  recorded on a 1-hop nbr  : 1.661e+08 (9.37%)
+  neighbour pairs sampled  : 876473 / 1378030
+
+=== Titan02 wee_WE_a1 trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.44 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 132.490 ms
+  CUDA event elapsed       : 132.478 ms
+  logical throughput (evt) : 13.376 GSteps/s
+  recorded on a 1-hop nbr  : 1.661e+08 (9.37%)
+  neighbour pairs sampled  : 876694 / 1378030
+
+=== Titan02 wee_WE_a1 trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.79 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 128.666 ms
+  CUDA event elapsed       : 128.651 ms
+  logical throughput (evt) : 13.773 GSteps/s
+  recorded on a 1-hop nbr  : 1.661e+08 (9.38%)
+  neighbour pairs sampled  : 876860 / 1378030
+
+=== Titan02 wee_WE_a1 trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.29 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 132.614 ms
+  CUDA event elapsed       : 132.602 ms
+  logical throughput (evt) : 13.363 GSteps/s
+  recorded on a 1-hop nbr  : 1.661e+08 (9.37%)
+  neighbour pairs sampled  : 876715 / 1378030
+
+=== Titan02 wee_a-1 trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 21.32 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 61.443 ms
+  CUDA event elapsed       : 61.407 ms
+  logical throughput (evt) : 28.856 GSteps/s
+  recorded on a 1-hop nbr  : 5.739e+08 (32.39%)
+  neighbour pairs sampled  : 1206656 / 1378030
+
+=== Titan02 wee_a-1 trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 20.75 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 62.370 ms
+  CUDA event elapsed       : 62.354 ms
+  logical throughput (evt) : 28.418 GSteps/s
+  recorded on a 1-hop nbr  : 5.739e+08 (32.39%)
+  neighbour pairs sampled  : 1206807 / 1378030
+
+=== Titan02 wee_a-1 trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.03 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 60.704 ms
+  CUDA event elapsed       : 60.693 ms
+  logical throughput (evt) : 29.195 GSteps/s
+  recorded on a 1-hop nbr  : 5.739e+08 (32.39%)
+  neighbour pairs sampled  : 1207438 / 1378030
+
+=== Titan02 wee_a-1 trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 14.40 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 60.136 ms
+  CUDA event elapsed       : 60.122 ms
+  logical throughput (evt) : 29.473 GSteps/s
+  recorded on a 1-hop nbr  : 5.739e+08 (32.39%)
+  neighbour pairs sampled  : 1207190 / 1378030
+
+=== Titan02 wee_a-1 trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.59 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 59.321 ms
+  CUDA event elapsed       : 59.308 ms
+  logical throughput (evt) : 29.877 GSteps/s
+  recorded on a 1-hop nbr  : 5.739e+08 (32.39%)
+  neighbour pairs sampled  : 1206750 / 1378030
+
+=== Titan02 wee_hmetisw trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.96 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 135.200 ms
+  CUDA event elapsed       : 135.187 ms
+  logical throughput (evt) : 13.108 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377493 / 1378030
+
+=== Titan02 wee_hmetisw trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.95 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 135.913 ms
+  CUDA event elapsed       : 135.900 ms
+  logical throughput (evt) : 13.039 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377498 / 1378030
+
+=== Titan02 wee_hmetisw trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.30 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 134.982 ms
+  CUDA event elapsed       : 134.971 ms
+  logical throughput (evt) : 13.128 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377519 / 1378030
+
+=== Titan02 wee_hmetisw trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.87 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 134.927 ms
+  CUDA event elapsed       : 134.917 ms
+  logical throughput (evt) : 13.134 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377486 / 1378030
+
+=== Titan02 wee_hmetisw trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 135.077 ms
+  CUDA event elapsed       : 135.064 ms
+  logical throughput (evt) : 13.119 GSteps/s
+  recorded on a 1-hop nbr  : 3.011e+08 (16.99%)
+  neighbour pairs sampled  : 1377505 / 1378030
+
+=== Titan02 wee_edvw_deg1 trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 22.71 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 449.603 ms
+  CUDA event elapsed       : 449.584 ms
+  logical throughput (evt) : 3.941 GSteps/s
+  recorded on a 1-hop nbr  : 3.086e+08 (17.42%)
+  neighbour pairs sampled  : 1375379 / 1378030
+  exact-scan fallbacks     : 43735238 (2.47e-02 of steps)
+
+=== Titan02 wee_edvw_deg1 trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 29.15 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 450.364 ms
+  CUDA event elapsed       : 450.349 ms
+  logical throughput (evt) : 3.935 GSteps/s
+  recorded on a 1-hop nbr  : 3.086e+08 (17.42%)
+  neighbour pairs sampled  : 1375382 / 1378030
+  exact-scan fallbacks     : 43741909 (2.47e-02 of steps)
+
+=== Titan02 wee_edvw_deg1 trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 24.99 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 449.903 ms
+  CUDA event elapsed       : 449.894 ms
+  logical throughput (evt) : 3.939 GSteps/s
+  recorded on a 1-hop nbr  : 3.086e+08 (17.41%)
+  neighbour pairs sampled  : 1375411 / 1378030
+  exact-scan fallbacks     : 43752546 (2.47e-02 of steps)
+
+=== Titan02 wee_edvw_deg1 trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 23.82 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 449.705 ms
+  CUDA event elapsed       : 449.684 ms
+  logical throughput (evt) : 3.940 GSteps/s
+  recorded on a 1-hop nbr  : 3.085e+08 (17.41%)
+  neighbour pairs sampled  : 1375395 / 1378030
+  exact-scan fallbacks     : 43750419 (2.47e-02 of steps)
+
+=== Titan02 wee_edvw_deg1 trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 25.33 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 449.835 ms
+  CUDA event elapsed       : 449.826 ms
+  logical throughput (evt) : 3.939 GSteps/s
+  recorded on a 1-hop nbr  : 3.086e+08 (17.42%)
+  neighbour pairs sampled  : 1375423 / 1378030
+  exact-scan fallbacks     : 43747861 (2.47e-02 of steps)
+
+=== Titan02 wee_edvw_deg-2_a1 trial 1
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 24.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 202.243 ms
+  CUDA event elapsed       : 202.233 ms
+  logical throughput (evt) : 8.762 GSteps/s
+  recorded on a 1-hop nbr  : 1.613e+08 (9.10%)
+  neighbour pairs sampled  : 838338 / 1378030
+  exact-scan fallbacks     : 18909718 (1.07e-02 of steps)
+
+=== Titan02 wee_edvw_deg-2_a1 trial 2
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 32.95 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 201.770 ms
+  CUDA event elapsed       : 201.758 ms
+  logical throughput (evt) : 8.783 GSteps/s
+  recorded on a 1-hop nbr  : 1.613e+08 (9.10%)
+  neighbour pairs sampled  : 838192 / 1378030
+  exact-scan fallbacks     : 18907306 (1.07e-02 of steps)
+
+=== Titan02 wee_edvw_deg-2_a1 trial 3
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 36.14 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 202.924 ms
+  CUDA event elapsed       : 202.910 ms
+  logical throughput (evt) : 8.733 GSteps/s
+  recorded on a 1-hop nbr  : 1.613e+08 (9.10%)
+  neighbour pairs sampled  : 838253 / 1378030
+  exact-scan fallbacks     : 18912811 (1.07e-02 of steps)
+
+=== Titan02 wee_edvw_deg-2_a1 trial 4
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 27.37 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 202.432 ms
+  CUDA event elapsed       : 202.421 ms
+  logical throughput (evt) : 8.754 GSteps/s
+  recorded on a 1-hop nbr  : 1.613e+08 (9.10%)
+  neighbour pairs sampled  : 838205 / 1378030
+  exact-scan fallbacks     : 18912967 (1.07e-02 of steps)
+
+=== Titan02 wee_edvw_deg-2_a1 trial 5
+Loading data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 27.16 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 202.902 ms
+  CUDA event elapsed       : 202.889 ms
+  logical throughput (evt) : 8.734 GSteps/s
+  recorded on a 1-hop nbr  : 1.613e+08 (9.10%)
+  neighbour pairs sampled  : 837452 / 1378030
+  exact-scan fallbacks     : 18909248 (1.07e-02 of steps)
+
+=== Titan03 ee_walk trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120
+  11 net(s) had repeated pins -> deduplicated
+  108 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 5686952
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 108.383 ms
+  CUDA event elapsed       : 108.370 ms
+  logical throughput (wall): 16.294 GSteps/s
+  logical throughput (evt) : 16.295 GSteps/s
+  recorded throughput      : 2.992 GRecords/s
+  walk budget              : 1.766e+09 steps
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 5686449 / 5686952 (99.99%)
+  vertices with no recorded visit: 18 (0.020%)
+
+=== Titan03 ee_walk trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120
+  11 net(s) had repeated pins -> deduplicated
+  108 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 5686952
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 109.019 ms
+  CUDA event elapsed       : 108.980 ms
+  logical throughput (wall): 16.198 GSteps/s
+  logical throughput (evt) : 16.204 GSteps/s
+  recorded throughput      : 2.974 GRecords/s
+  walk budget              : 1.766e+09 steps
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 5686393 / 5686952 (99.99%)
+  vertices with no recorded visit: 18 (0.020%)
+
+=== Titan03 ee_walk trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120
+  11 net(s) had repeated pins -> deduplicated
+  108 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 5686952
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 108.498 ms
+  CUDA event elapsed       : 108.486 ms
+  logical throughput (wall): 16.276 GSteps/s
+  logical throughput (evt) : 16.278 GSteps/s
+  recorded throughput      : 2.989 GRecords/s
+  walk budget              : 1.766e+09 steps
+  recorded on a 1-hop nbr  : 3.243e+08 (18.37%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 5686416 / 5686952 (99.99%)
+  vertices with no recorded visit: 18 (0.020%)
+
+=== Titan03 ee_walk trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120
+  11 net(s) had repeated pins -> deduplicated
+  108 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 5686952
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 102.711 ms
+  CUDA event elapsed       : 102.695 ms
+  logical throughput (wall): 17.193 GSteps/s
+  logical throughput (evt) : 17.196 GSteps/s
+  recorded throughput      : 3.157 GRecords/s
+  walk budget              : 1.766e+09 steps
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 5686416 / 5686952 (99.99%)
+  vertices with no recorded visit: 18 (0.020%)
+
+=== Titan03 ee_walk trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120
+  11 net(s) had repeated pins -> deduplicated
+  108 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 5686952
+
+EE walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 108.909 ms
+  CUDA event elapsed       : 108.889 ms
+  logical throughput (wall): 16.215 GSteps/s
+  logical throughput (evt) : 16.218 GSteps/s
+  recorded throughput      : 2.978 GRecords/s
+  walk budget              : 1.766e+09 steps
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 5686420 / 5686952 (99.99%)
+  vertices with no recorded visit: 18 (0.020%)
+
+=== Titan03 wee_EE trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.58 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 245.564 ms
+  CUDA event elapsed       : 245.533 ms
+  logical throughput (evt) : 7.192 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686428 / 5686952
+
+=== Titan03 wee_EE trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.88 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 245.219 ms
+  CUDA event elapsed       : 245.209 ms
+  logical throughput (evt) : 7.202 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686383 / 5686952
+
+=== Titan03 wee_EE trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.01 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 245.779 ms
+  CUDA event elapsed       : 245.770 ms
+  logical throughput (evt) : 7.185 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686409 / 5686952
+
+=== Titan03 wee_EE trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.51 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 245.372 ms
+  CUDA event elapsed       : 245.360 ms
+  logical throughput (evt) : 7.197 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686406 / 5686952
+
+=== Titan03 wee_EE trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 15.32 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 246.084 ms
+  CUDA event elapsed       : 246.052 ms
+  logical throughput (evt) : 7.177 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686405 / 5686952
+
+=== Titan03 wee_WE_a1 trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 17.93 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 264.863 ms
+  CUDA event elapsed       : 264.850 ms
+  logical throughput (evt) : 6.668 GSteps/s
+  recorded on a 1-hop nbr  : 2.448e+08 (13.86%)
+  neighbour pairs sampled  : 3432933 / 5686952
+
+=== Titan03 wee_WE_a1 trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.33 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 264.815 ms
+  CUDA event elapsed       : 264.807 ms
+  logical throughput (evt) : 6.669 GSteps/s
+  recorded on a 1-hop nbr  : 2.448e+08 (13.86%)
+  neighbour pairs sampled  : 3432722 / 5686952
+
+=== Titan03 wee_WE_a1 trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.52 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 264.348 ms
+  CUDA event elapsed       : 264.338 ms
+  logical throughput (evt) : 6.681 GSteps/s
+  recorded on a 1-hop nbr  : 2.447e+08 (13.86%)
+  neighbour pairs sampled  : 3433510 / 5686952
+
+=== Titan03 wee_WE_a1 trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.95 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 264.614 ms
+  CUDA event elapsed       : 264.592 ms
+  logical throughput (evt) : 6.674 GSteps/s
+  recorded on a 1-hop nbr  : 2.448e+08 (13.86%)
+  neighbour pairs sampled  : 3433755 / 5686952
+
+=== Titan03 wee_WE_a1 trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 13.94 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 265.114 ms
+  CUDA event elapsed       : 265.103 ms
+  logical throughput (evt) : 6.661 GSteps/s
+  recorded on a 1-hop nbr  : 2.447e+08 (13.86%)
+  neighbour pairs sampled  : 3433643 / 5686952
+
+=== Titan03 wee_a-1 trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 20.39 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 103.406 ms
+  CUDA event elapsed       : 103.394 ms
+  logical throughput (evt) : 17.080 GSteps/s
+  recorded on a 1-hop nbr  : 6.980e+08 (39.53%)
+  neighbour pairs sampled  : 4365136 / 5686952
+
+=== Titan03 wee_a-1 trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 21.20 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 103.366 ms
+  CUDA event elapsed       : 103.348 ms
+  logical throughput (evt) : 17.087 GSteps/s
+  recorded on a 1-hop nbr  : 6.981e+08 (39.53%)
+  neighbour pairs sampled  : 4362972 / 5686952
+
+=== Titan03 wee_a-1 trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 10.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 102.726 ms
+  CUDA event elapsed       : 102.715 ms
+  logical throughput (evt) : 17.193 GSteps/s
+  recorded on a 1-hop nbr  : 6.980e+08 (39.53%)
+  neighbour pairs sampled  : 4364441 / 5686952
+
+=== Titan03 wee_a-1 trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.63 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 102.313 ms
+  CUDA event elapsed       : 102.302 ms
+  logical throughput (evt) : 17.262 GSteps/s
+  recorded on a 1-hop nbr  : 6.981e+08 (39.53%)
+  neighbour pairs sampled  : 4364293 / 5686952
+
+=== Titan03 wee_a-1 trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 17.33 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 102.698 ms
+  CUDA event elapsed       : 102.684 ms
+  logical throughput (evt) : 17.198 GSteps/s
+  recorded on a 1-hop nbr  : 6.981e+08 (39.53%)
+  neighbour pairs sampled  : 4364020 / 5686952
+
+=== Titan03 wee_hmetisw trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 245.276 ms
+  CUDA event elapsed       : 245.266 ms
+  logical throughput (evt) : 7.200 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686428 / 5686952
+
+=== Titan03 wee_hmetisw trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.40 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 245.744 ms
+  CUDA event elapsed       : 245.719 ms
+  logical throughput (evt) : 7.187 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686383 / 5686952
+
+=== Titan03 wee_hmetisw trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.53 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 245.892 ms
+  CUDA event elapsed       : 245.881 ms
+  logical throughput (evt) : 7.182 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686409 / 5686952
+
+=== Titan03 wee_hmetisw trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.75 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 245.601 ms
+  CUDA event elapsed       : 245.591 ms
+  logical throughput (evt) : 7.191 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686406 / 5686952
+
+=== Titan03 wee_hmetisw trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  NOTE: --hmetis-weights given but the file has no net weights; w(e)=1
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.17 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 245.397 ms
+  CUDA event elapsed       : 245.387 ms
+  logical throughput (evt) : 7.197 GSteps/s
+  recorded on a 1-hop nbr  : 3.243e+08 (18.36%)
+  neighbour pairs sampled  : 5686405 / 5686952
+
+=== Titan03 wee_edvw_deg1 trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 16.81 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 482.672 ms
+  CUDA event elapsed       : 482.664 ms
+  logical throughput (evt) : 3.659 GSteps/s
+  recorded on a 1-hop nbr  : 3.264e+08 (18.48%)
+  neighbour pairs sampled  : 5682840 / 5686952
+  exact-scan fallbacks     : 496615 (2.81e-04 of steps)
+
+=== Titan03 wee_edvw_deg1 trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 15.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 482.926 ms
+  CUDA event elapsed       : 482.919 ms
+  logical throughput (evt) : 3.657 GSteps/s
+  recorded on a 1-hop nbr  : 3.264e+08 (18.48%)
+  neighbour pairs sampled  : 5682898 / 5686952
+  exact-scan fallbacks     : 497541 (2.82e-04 of steps)
+
+=== Titan03 wee_edvw_deg1 trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 17.59 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 483.144 ms
+  CUDA event elapsed       : 483.137 ms
+  logical throughput (evt) : 3.655 GSteps/s
+  recorded on a 1-hop nbr  : 3.263e+08 (18.48%)
+  neighbour pairs sampled  : 5683089 / 5686952
+  exact-scan fallbacks     : 497183 (2.82e-04 of steps)
+
+=== Titan03 wee_edvw_deg1 trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 24.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 483.676 ms
+  CUDA event elapsed       : 483.664 ms
+  logical throughput (evt) : 3.651 GSteps/s
+  recorded on a 1-hop nbr  : 3.263e+08 (18.48%)
+  neighbour pairs sampled  : 5682963 / 5686952
+  exact-scan fallbacks     : 497427 (2.82e-04 of steps)
+
+=== Titan03 wee_edvw_deg1 trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 31.07 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 484.258 ms
+  CUDA event elapsed       : 484.246 ms
+  logical throughput (evt) : 3.647 GSteps/s
+  recorded on a 1-hop nbr  : 3.264e+08 (18.48%)
+  neighbour pairs sampled  : 5682885 / 5686952
+  exact-scan fallbacks     : 497918 (2.82e-04 of steps)
+
+=== Titan03 wee_edvw_deg-2_a1 trial 1
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 21.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=43
+  wall time (timed workflow): 337.494 ms
+  CUDA event elapsed       : 337.478 ms
+  logical throughput (evt) : 5.233 GSteps/s
+  recorded on a 1-hop nbr  : 2.333e+08 (13.21%)
+  neighbour pairs sampled  : 3281066 / 5686952
+  exact-scan fallbacks     : 432831 (2.45e-04 of steps)
+
+=== Titan03 wee_edvw_deg-2_a1 trial 2
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 28.65 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=44
+  wall time (timed workflow): 335.963 ms
+  CUDA event elapsed       : 335.953 ms
+  logical throughput (evt) : 5.256 GSteps/s
+  recorded on a 1-hop nbr  : 2.333e+08 (13.21%)
+  neighbour pairs sampled  : 3279349 / 5686952
+  exact-scan fallbacks     : 432160 (2.45e-04 of steps)
+
+=== Titan03 wee_edvw_deg-2_a1 trial 3
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 31.82 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=45
+  wall time (timed workflow): 336.869 ms
+  CUDA event elapsed       : 336.861 ms
+  logical throughput (evt) : 5.242 GSteps/s
+  recorded on a 1-hop nbr  : 2.333e+08 (13.21%)
+  neighbour pairs sampled  : 3279872 / 5686952
+  exact-scan fallbacks     : 432824 (2.45e-04 of steps)
+
+=== Titan03 wee_edvw_deg-2_a1 trial 4
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 24.85 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=46
+  wall time (timed workflow): 336.736 ms
+  CUDA event elapsed       : 336.728 ms
+  logical throughput (evt) : 5.244 GSteps/s
+  recorded on a 1-hop nbr  : 2.333e+08 (13.21%)
+  neighbour pairs sampled  : 3280485 / 5686952
+  exact-scan fallbacks     : 432956 (2.45e-04 of steps)
+
+=== Titan03 wee_edvw_deg-2_a1 trial 5
+Loading data/Titan03.hgr ...
+  91976 vertices, 92827 hyperedges, 503911 pins, max |e| = 49120, 1-hop pairs 5686952
+  108 net(s) with |e| > 256 excluded from 1-hop lists
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 24.22 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.150 repeats=10 seed=47
+  wall time (timed workflow): 337.126 ms
+  CUDA event elapsed       : 337.118 ms
+  logical throughput (evt) : 5.238 GSteps/s
+  recorded on a 1-hop nbr  : 2.333e+08 (13.21%)
+  neighbour pairs sampled  : 3281068 / 5686952
+  exact-scan fallbacks     : 431954 (2.45e-04 of steps)
+

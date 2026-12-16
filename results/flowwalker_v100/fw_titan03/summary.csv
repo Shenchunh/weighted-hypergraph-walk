@@ -1,0 +1,17 @@
+graph,system,model,variant,median_ms,runs
+Titan03,ours,EE,ee_walk,13.559,1
+Titan03,ours,EE,wee_packed,46.508,1
+Titan03,flowwalker,EE,zprs,8992.765,1
+Titan03,flowwalker,EE,dprs,13657.490,1
+Titan03,ours,WE_a1,wee_packed,27.253,1
+Titan03,flowwalker,WE_a1,zprs,58302.625,1
+Titan03,flowwalker,WE_a1,dprs,94485.878,1
+Titan03,ours,a-1,wee_packed,16.115,1
+Titan03,flowwalker,a-1,zprs,1661.170,1
+Titan03,flowwalker,a-1,dprs,425.736,1
+Titan03,ours,edvw_deg1,wee_packed,89.802,1
+Titan03,flowwalker,edvw_deg1,zprs,7546.662,1
+Titan03,flowwalker,edvw_deg1,dprs,11153.063,1
+Titan03,ours,edvw_deg-2_a1,wee_packed,31.988,1
+Titan03,flowwalker,edvw_deg-2_a1,zprs,64041.534,1
+Titan03,flowwalker,edvw_deg-2_a1,dprs,102464.204,1

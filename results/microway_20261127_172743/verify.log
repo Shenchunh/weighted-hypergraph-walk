@@ -1,0 +1,101 @@
+=== ibm01 EE
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 0.98 ms (host)
+Verifying one-step weighted law: 200 reps x 128 walkers = 25600 samples/vertex
+  vertices checked            : 2126 (stride 6)
+  pairs compared              : 35532
+  max  |empirical - analytic| : 0.009922  (u=10765 v=8832, 1-based)
+  mean |empirical - analytic| : 0.00095760
+  max per-pair z-score        : 4.13  (analytic 0.0352, empirical 0.0304)
+  mean z^2 (exact sampler ~1) : 0.9916   |z|>3: 0.304% (Gaussian 0.270%)
+  3-sigma sampling noise floor: 0.009375
+  max mass outside 1-hop row  : 0.000000  (>0 only if nets > --maxcard)
+
+  RESULT: PASS -- the walk reproduces the analytic weighted law within sampling noise
+
+=== ibm01 WE_a1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.16 ms (host)
+Verifying one-step weighted law: 200 reps x 128 walkers = 25600 samples/vertex
+  vertices checked            : 2126 (stride 6)
+  pairs compared              : 35532
+  max  |empirical - analytic| : 0.009922  (u=10765 v=8832, 1-based)
+  mean |empirical - analytic| : 0.00103593
+  max per-pair z-score        : 4.72  (analytic 0.0667, empirical 0.074)
+  mean z^2 (exact sampler ~1) : 0.9982   |z|>3: 0.293% (Gaussian 0.270%)
+  3-sigma sampling noise floor: 0.009375
+  max mass outside 1-hop row  : 0.000000  (>0 only if nets > --maxcard)
+
+  RESULT: PASS -- the walk reproduces the analytic weighted law within sampling noise
+
+=== ibm01 a-1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.30 ms (host)
+Verifying one-step weighted law: 200 reps x 128 walkers = 25600 samples/vertex
+  vertices checked            : 2126 (stride 6)
+  pairs compared              : 35532
+  max  |empirical - analytic| : 0.010560  (u=3475 v=6483, 1-based)
+  mean |empirical - analytic| : 0.00073221
+  max per-pair z-score        : 4.53  (analytic 0.167, empirical 0.177)
+  mean z^2 (exact sampler ~1) : 0.9944   |z|>3: 0.298% (Gaussian 0.270%)
+  3-sigma sampling noise floor: 0.009375
+  max mass outside 1-hop row  : 0.000000  (>0 only if nets > --maxcard)
+
+  RESULT: PASS -- the walk reproduces the analytic weighted law within sampling noise
+
+=== ibm01 edvw_deg1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.03 ms (host)
+Verifying one-step weighted law: 200 reps x 128 walkers = 25600 samples/vertex
+  vertices checked            : 2126 (stride 6)
+  pairs compared              : 35532
+  max  |empirical - analytic| : 0.010508  (u=1171 v=1874, 1-based)
+  mean |empirical - analytic| : 0.00093659
+  max per-pair z-score        : 4.34  (analytic 0.0384, empirical 0.0436)
+  mean z^2 (exact sampler ~1) : 0.9911   |z|>3: 0.253% (Gaussian 0.270%)
+  3-sigma sampling noise floor: 0.009375
+  max mass outside 1-hop row  : 0.000000  (>0 only if nets > --maxcard)
+  exact-scan fallbacks        : 334976
+
+  RESULT: PASS -- the walk reproduces the analytic weighted law within sampling noise
+
+=== ibm01 edvw_deg-2_a1
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.67 ms (host)
+Verifying one-step weighted law: 200 reps x 128 walkers = 25600 samples/vertex
+  vertices checked            : 2126 (stride 6)
+  pairs compared              : 35532
+  max  |empirical - analytic| : 0.009922  (u=10765 v=8832, 1-based)
+  mean |empirical - analytic| : 0.00098840
+  max per-pair z-score        : 4.08  (analytic 0.0501, empirical 0.0445)
+  mean z^2 (exact sampler ~1) : 1.0036   |z|>3: 0.298% (Gaussian 0.270%)
+  3-sigma sampling noise floor: 0.009375
+  max mass outside 1-hop row  : 0.000000  (>0 only if nets > --maxcard)
+  exact-scan fallbacks        : 14773383
+
+  RESULT: PASS -- the walk reproduces the analytic weighted law within sampling noise
+
+Loading data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+Verifying one-step EE law: 200 reps x 128 walkers = 25600 samples/vertex
+  vertices checked            : 2126 (stride 6)
+  pairs compared              : 35532
+  max  |empirical - analytic| : 0.011484  (u=8580 v=388)
+  mean |empirical - analytic| : 0.00096378
+  3-sigma sampling noise floor: 0.009375
+  max probability mass falling outside the 1-hop row: 0.000000
+      (this is >0 only because nets larger than --maxcard are
+       excluded from the neighbour lists; raise --maxcard to 0-out)
+
+  RESULT: PASS -- the walk reproduces the analytic EE law within sampling noise

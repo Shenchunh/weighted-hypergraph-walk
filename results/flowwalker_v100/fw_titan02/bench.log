@@ -1,0 +1,216 @@
+=== Titan02 ours EE ee_walk 1
+Loading wee/data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511
+  27 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1378030
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 11.647 ms
+  CUDA event elapsed       : 11.637 ms
+  logical throughput (wall): 15.214 GSteps/s
+  logical throughput (evt) : 15.227 GSteps/s
+  recorded throughput      : 0.889 GRecords/s
+  walk budget              : 1.772e+08 steps
+  recorded on a 1-hop nbr  : 1.036e+07 (5.85%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 1095598 / 1378030 (79.50%)
+  vertices with no recorded visit: 3 (0.003%)
+
+=== Titan02 ours EE wee_packed 1
+Loading wee/data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 23.19 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 32.194 ms
+  CUDA event elapsed       : 32.175 ms
+  logical throughput (evt) : 5.507 GSteps/s
+  recorded on a 1-hop nbr  : 1.035e+07 (5.84%)
+  neighbour pairs sampled  : 1095912 / 1378030
+
+=== Titan02 flowwalker EE zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00624204 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:25050.718069 ms
+FW_SAMPLE_TIME_MS 25050.7181
+
+=== Titan02 flowwalker EE dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00885081 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:40255.057096 ms
+FW_SAMPLE_TIME_MS 40255.0571
+
+=== Titan02 ours WE_a1 wee_packed 1
+Loading wee/data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 18.73 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 14.311 ms
+  CUDA event elapsed       : 14.300 ms
+  logical throughput (evt) : 12.391 GSteps/s
+  recorded on a 1-hop nbr  : 7.863e+06 (4.44%)
+  neighbour pairs sampled  : 660561 / 1378030
+
+=== Titan02 flowwalker WE_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00810003 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:87661.767960 ms
+FW_SAMPLE_TIME_MS 87661.7680
+
+=== Titan02 flowwalker WE_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00654197 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:142383.714914 ms
+FW_SAMPLE_TIME_MS 142383.7149
+
+=== Titan02 ours a-1 wee_packed 1
+Loading wee/data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 15.07 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 9.944 ms
+  CUDA event elapsed       : 9.925 ms
+  logical throughput (evt) : 17.853 GSteps/s
+  recorded on a 1-hop nbr  : 3.348e+07 (18.89%)
+  neighbour pairs sampled  : 873072 / 1378030
+
+=== Titan02 flowwalker a-1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00538588 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:1642.488003 ms
+FW_SAMPLE_TIME_MS 1642.4880
+
+=== Titan02 flowwalker a-1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.008178 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:411.961079 ms
+FW_SAMPLE_TIME_MS 411.9611
+
+=== Titan02 ours edvw_deg1 wee_packed 1
+Loading wee/data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 65.06 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 73.646 ms
+  CUDA event elapsed       : 73.636 ms
+  logical throughput (evt) : 2.406 GSteps/s
+  recorded on a 1-hop nbr  : 1.134e+07 (6.40%)
+  neighbour pairs sampled  : 1069894 / 1378030
+  exact-scan fallbacks     : 8481798 (4.79e-02 of steps)
+
+=== Titan02 flowwalker edvw_deg1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00531292 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:12970.662117 ms
+FW_SAMPLE_TIME_MS 12970.6621
+
+=== Titan02 flowwalker edvw_deg1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00834394 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:20171.498775 ms
+FW_SAMPLE_TIME_MS 20171.4988
+
+=== Titan02 ours edvw_deg-2_a1 wee_packed 1
+Loading wee/data/Titan02.hgr ...
+  92290 vertices, 125305 hyperedges, 453181 pins, max |e| = 62511, 1-hop pairs 1378030
+  27 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 28.66 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 18.747 ms
+  CUDA event elapsed       : 18.735 ms
+  logical throughput (evt) : 9.458 GSteps/s
+  recorded on a 1-hop nbr  : 7.166e+06 (4.04%)
+  neighbour pairs sampled  : 650294 / 1378030
+  exact-scan fallbacks     : 451801 (2.55e-03 of steps)
+
+=== Titan02 flowwalker edvw_deg-2_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00559092 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:84424.396992 ms
+FW_SAMPLE_TIME_MS 84424.3970
+
+=== Titan02 flowwalker edvw_deg-2_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00618696 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:135911.480188 ms
+FW_SAMPLE_TIME_MS 135911.4802
+

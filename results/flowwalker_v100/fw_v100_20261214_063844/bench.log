@@ -1,0 +1,3744 @@
+=== ibm01 ours EE ee_walk 1
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 1.220 ms
+  CUDA event elapsed       : 1.209 ms
+  logical throughput (wall): 20.064 GSteps/s
+  logical throughput (evt) : 20.249 GSteps/s
+  recorded throughput      : 2.277 GRecords/s
+  walk budget              : 2.448e+07 steps
+  recorded on a 1-hop nbr  : 2.779e+06 (11.35%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 214316 / 218366 (98.15%)
+
+=== ibm01 ours EE wee_packed 1
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 1.970 ms
+  CUDA event elapsed       : 1.959 ms
+  logical throughput (evt) : 12.495 GSteps/s
+  recorded on a 1-hop nbr  : 2.781e+06 (11.36%)
+  neighbour pairs sampled  : 214356 / 218366
+
+=== ibm01 flowwalker EE zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00113988 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.095034 ms
+FW_SAMPLE_TIME_MS 225.0950
+
+=== ibm01 flowwalker EE dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00114012 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.848110 ms
+FW_SAMPLE_TIME_MS 42.8481
+
+=== ibm01 ours WE_a1 wee_packed 1
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.97 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 1.776 ms
+  CUDA event elapsed       : 1.766 ms
+  logical throughput (evt) : 13.864 GSteps/s
+  recorded on a 1-hop nbr  : 3.519e+06 (14.37%)
+  neighbour pairs sampled  : 216991 / 218366
+
+=== ibm01 flowwalker WE_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00125599 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:224.975109 ms
+FW_SAMPLE_TIME_MS 224.9751
+
+=== ibm01 flowwalker WE_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00110793 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.227983 ms
+FW_SAMPLE_TIME_MS 42.2280
+
+=== ibm01 ours a-1 wee_packed 1
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.88 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 1.742 ms
+  CUDA event elapsed       : 1.732 ms
+  logical throughput (evt) : 14.139 GSteps/s
+  recorded on a 1-hop nbr  : 3.992e+06 (16.31%)
+  neighbour pairs sampled  : 189602 / 218366
+
+=== ibm01 flowwalker a-1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00114894 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:222.486019 ms
+FW_SAMPLE_TIME_MS 222.4860
+
+=== ibm01 flowwalker a-1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00118399 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:41.921139 ms
+FW_SAMPLE_TIME_MS 41.9211
+
+=== ibm01 ours edvw_deg1 wee_packed 1
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.13 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 2.626 ms
+  CUDA event elapsed       : 2.607 ms
+  logical throughput (evt) : 9.393 GSteps/s
+  recorded on a 1-hop nbr  : 2.818e+06 (11.51%)
+  neighbour pairs sampled  : 210702 / 218366
+  exact-scan fallbacks     : 65340 (2.67e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00111389 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.461006 ms
+FW_SAMPLE_TIME_MS 225.4610
+
+=== ibm01 flowwalker edvw_deg1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.001127 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.659044 ms
+FW_SAMPLE_TIME_MS 42.6590
+
+=== ibm01 ours edvw_deg-2_a1 wee_packed 1
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.70 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 2.369 ms
+  CUDA event elapsed       : 2.359 ms
+  logical throughput (evt) : 10.380 GSteps/s
+  recorded on a 1-hop nbr  : 3.528e+06 (14.41%)
+  neighbour pairs sampled  : 216206 / 218366
+  exact-scan fallbacks     : 134067 (5.48e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg-2_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000773907 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:223.369122 ms
+FW_SAMPLE_TIME_MS 223.3691
+
+=== ibm01 flowwalker edvw_deg-2_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00109482 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:41.903019 ms
+FW_SAMPLE_TIME_MS 41.9030
+
+=== ibm01 ours EE ee_walk 2
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 1.226 ms
+  CUDA event elapsed       : 1.215 ms
+  logical throughput (wall): 19.963 GSteps/s
+  logical throughput (evt) : 20.159 GSteps/s
+  recorded throughput      : 2.270 GRecords/s
+  walk budget              : 2.448e+07 steps
+  recorded on a 1-hop nbr  : 2.784e+06 (11.37%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 214447 / 218366 (98.21%)
+
+=== ibm01 ours EE wee_packed 2
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.28 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 1.946 ms
+  CUDA event elapsed       : 1.935 ms
+  logical throughput (evt) : 12.651 GSteps/s
+  recorded on a 1-hop nbr  : 2.787e+06 (11.38%)
+  neighbour pairs sampled  : 214334 / 218366
+
+=== ibm01 flowwalker EE zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00108194 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.083113 ms
+FW_SAMPLE_TIME_MS 225.0831
+
+=== ibm01 flowwalker EE dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.0007689 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.677879 ms
+FW_SAMPLE_TIME_MS 42.6779
+
+=== ibm01 ours WE_a1 wee_packed 2
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.21 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 1.787 ms
+  CUDA event elapsed       : 1.775 ms
+  logical throughput (evt) : 13.795 GSteps/s
+  recorded on a 1-hop nbr  : 3.513e+06 (14.35%)
+  neighbour pairs sampled  : 216944 / 218366
+
+=== ibm01 flowwalker WE_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00104117 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.051165 ms
+FW_SAMPLE_TIME_MS 225.0512
+
+=== ibm01 flowwalker WE_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00097394 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.366982 ms
+FW_SAMPLE_TIME_MS 42.3670
+
+=== ibm01 ours a-1 wee_packed 2
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.98 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 1.741 ms
+  CUDA event elapsed       : 1.731 ms
+  logical throughput (evt) : 14.141 GSteps/s
+  recorded on a 1-hop nbr  : 4.001e+06 (16.34%)
+  neighbour pairs sampled  : 189390 / 218366
+
+=== ibm01 flowwalker a-1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00107694 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:222.550869 ms
+FW_SAMPLE_TIME_MS 222.5509
+
+=== ibm01 flowwalker a-1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00114703 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.230844 ms
+FW_SAMPLE_TIME_MS 42.2308
+
+=== ibm01 ours edvw_deg1 wee_packed 2
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.48 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 2.683 ms
+  CUDA event elapsed       : 2.666 ms
+  logical throughput (evt) : 9.182 GSteps/s
+  recorded on a 1-hop nbr  : 2.816e+06 (11.50%)
+  neighbour pairs sampled  : 210709 / 218366
+  exact-scan fallbacks     : 64701 (2.64e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000899792 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.512028 ms
+FW_SAMPLE_TIME_MS 225.5120
+
+=== ibm01 flowwalker edvw_deg1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00115299 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.927027 ms
+FW_SAMPLE_TIME_MS 42.9270
+
+=== ibm01 ours edvw_deg-2_a1 wee_packed 2
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.43 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 2.365 ms
+  CUDA event elapsed       : 2.348 ms
+  logical throughput (evt) : 10.430 GSteps/s
+  recorded on a 1-hop nbr  : 3.521e+06 (14.38%)
+  neighbour pairs sampled  : 216266 / 218366
+  exact-scan fallbacks     : 133955 (5.47e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg-2_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00117302 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:223.253965 ms
+FW_SAMPLE_TIME_MS 223.2540
+
+=== ibm01 flowwalker edvw_deg-2_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00116396 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:41.946888 ms
+FW_SAMPLE_TIME_MS 41.9469
+
+=== ibm01 ours EE ee_walk 3
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 1.228 ms
+  CUDA event elapsed       : 1.216 ms
+  logical throughput (wall): 19.939 GSteps/s
+  logical throughput (evt) : 20.129 GSteps/s
+  recorded throughput      : 2.266 GRecords/s
+  walk budget              : 2.448e+07 steps
+  recorded on a 1-hop nbr  : 2.783e+06 (11.36%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 214313 / 218366 (98.14%)
+
+=== ibm01 ours EE wee_packed 3
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.30 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 1.951 ms
+  CUDA event elapsed       : 1.942 ms
+  logical throughput (evt) : 12.610 GSteps/s
+  recorded on a 1-hop nbr  : 2.781e+06 (11.36%)
+  neighbour pairs sampled  : 214339 / 218366
+
+=== ibm01 flowwalker EE zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00107002 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.224018 ms
+FW_SAMPLE_TIME_MS 225.2240
+
+=== ibm01 flowwalker EE dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00105596 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.550087 ms
+FW_SAMPLE_TIME_MS 42.5501
+
+=== ibm01 ours WE_a1 wee_packed 3
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.85 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 1.776 ms
+  CUDA event elapsed       : 1.766 ms
+  logical throughput (evt) : 13.865 GSteps/s
+  recorded on a 1-hop nbr  : 3.519e+06 (14.37%)
+  neighbour pairs sampled  : 216898 / 218366
+
+=== ibm01 flowwalker WE_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000920057 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.080967 ms
+FW_SAMPLE_TIME_MS 225.0810
+
+=== ibm01 flowwalker WE_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000815153 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.351961 ms
+FW_SAMPLE_TIME_MS 42.3520
+
+=== ibm01 ours a-1 wee_packed 3
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.89 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 1.737 ms
+  CUDA event elapsed       : 1.721 ms
+  logical throughput (evt) : 14.226 GSteps/s
+  recorded on a 1-hop nbr  : 3.997e+06 (16.33%)
+  neighbour pairs sampled  : 189332 / 218366
+
+=== ibm01 flowwalker a-1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00113606 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:222.398996 ms
+FW_SAMPLE_TIME_MS 222.3990
+
+=== ibm01 flowwalker a-1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000777006 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.025089 ms
+FW_SAMPLE_TIME_MS 42.0251
+
+=== ibm01 ours edvw_deg1 wee_packed 3
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.62 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 2.620 ms
+  CUDA event elapsed       : 2.609 ms
+  logical throughput (evt) : 9.386 GSteps/s
+  recorded on a 1-hop nbr  : 2.820e+06 (11.52%)
+  neighbour pairs sampled  : 210706 / 218366
+  exact-scan fallbacks     : 64935 (2.65e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000836134 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.469828 ms
+FW_SAMPLE_TIME_MS 225.4698
+
+=== ibm01 flowwalker edvw_deg1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000863075 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.544127 ms
+FW_SAMPLE_TIME_MS 42.5441
+
+=== ibm01 ours edvw_deg-2_a1 wee_packed 3
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.74 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 2.353 ms
+  CUDA event elapsed       : 2.341 ms
+  logical throughput (evt) : 10.458 GSteps/s
+  recorded on a 1-hop nbr  : 3.526e+06 (14.40%)
+  neighbour pairs sampled  : 216249 / 218366
+  exact-scan fallbacks     : 133801 (5.46e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg-2_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00113511 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:223.347902 ms
+FW_SAMPLE_TIME_MS 223.3479
+
+=== ibm01 flowwalker edvw_deg-2_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000921011 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:41.879892 ms
+FW_SAMPLE_TIME_MS 41.8799
+
+=== ibm01 ours EE ee_walk 4
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 1.218 ms
+  CUDA event elapsed       : 1.206 ms
+  logical throughput (wall): 20.107 GSteps/s
+  logical throughput (evt) : 20.295 GSteps/s
+  recorded throughput      : 2.282 GRecords/s
+  walk budget              : 2.448e+07 steps
+  recorded on a 1-hop nbr  : 2.779e+06 (11.35%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 214387 / 218366 (98.18%)
+
+=== ibm01 ours EE wee_packed 4
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.34 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 1.958 ms
+  CUDA event elapsed       : 1.947 ms
+  logical throughput (evt) : 12.573 GSteps/s
+  recorded on a 1-hop nbr  : 2.784e+06 (11.37%)
+  neighbour pairs sampled  : 214302 / 218366
+
+=== ibm01 flowwalker EE zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00112605 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.223064 ms
+FW_SAMPLE_TIME_MS 225.2231
+
+=== ibm01 flowwalker EE dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000872135 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.669058 ms
+FW_SAMPLE_TIME_MS 42.6691
+
+=== ibm01 ours WE_a1 wee_packed 4
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 1.793 ms
+  CUDA event elapsed       : 1.783 ms
+  logical throughput (evt) : 13.732 GSteps/s
+  recorded on a 1-hop nbr  : 3.515e+06 (14.36%)
+  neighbour pairs sampled  : 216907 / 218366
+
+=== ibm01 flowwalker WE_a1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000962973 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.054979 ms
+FW_SAMPLE_TIME_MS 225.0550
+
+=== ibm01 flowwalker WE_a1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00109196 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.121887 ms
+FW_SAMPLE_TIME_MS 42.1219
+
+=== ibm01 ours a-1 wee_packed 4
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.32 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 1.740 ms
+  CUDA event elapsed       : 1.729 ms
+  logical throughput (evt) : 14.165 GSteps/s
+  recorded on a 1-hop nbr  : 3.999e+06 (16.33%)
+  neighbour pairs sampled  : 189747 / 218366
+
+=== ibm01 flowwalker a-1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00110888 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:222.543955 ms
+FW_SAMPLE_TIME_MS 222.5440
+
+=== ibm01 flowwalker a-1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00103211 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.071104 ms
+FW_SAMPLE_TIME_MS 42.0711
+
+=== ibm01 ours edvw_deg1 wee_packed 4
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 2.95 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 2.606 ms
+  CUDA event elapsed       : 2.595 ms
+  logical throughput (evt) : 9.435 GSteps/s
+  recorded on a 1-hop nbr  : 2.816e+06 (11.50%)
+  neighbour pairs sampled  : 210809 / 218366
+  exact-scan fallbacks     : 64933 (2.65e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00116205 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.522041 ms
+FW_SAMPLE_TIME_MS 225.5220
+
+=== ibm01 flowwalker edvw_deg1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00107408 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.527914 ms
+FW_SAMPLE_TIME_MS 42.5279
+
+=== ibm01 ours edvw_deg-2_a1 wee_packed 4
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 2.339 ms
+  CUDA event elapsed       : 2.328 ms
+  logical throughput (evt) : 10.517 GSteps/s
+  recorded on a 1-hop nbr  : 3.523e+06 (14.39%)
+  neighbour pairs sampled  : 216176 / 218366
+  exact-scan fallbacks     : 133628 (5.46e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg-2_a1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00100398 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:223.335981 ms
+FW_SAMPLE_TIME_MS 223.3360
+
+=== ibm01 flowwalker edvw_deg-2_a1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00102782 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:41.799068 ms
+FW_SAMPLE_TIME_MS 41.7991
+
+=== ibm01 ours EE ee_walk 5
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42
+  1-hop neighbour pairs: 218366
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 1.225 ms
+  CUDA event elapsed       : 1.212 ms
+  logical throughput (wall): 19.987 GSteps/s
+  logical throughput (evt) : 20.200 GSteps/s
+  recorded throughput      : 2.271 GRecords/s
+  walk budget              : 2.448e+07 steps
+  recorded on a 1-hop nbr  : 2.782e+06 (11.36%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 214308 / 218366 (98.14%)
+
+=== ibm01 ours EE wee_packed 5
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 1.958 ms
+  CUDA event elapsed       : 1.941 ms
+  logical throughput (evt) : 12.613 GSteps/s
+  recorded on a 1-hop nbr  : 2.787e+06 (11.38%)
+  neighbour pairs sampled  : 214234 / 218366
+
+=== ibm01 flowwalker EE zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00107718 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.218058 ms
+FW_SAMPLE_TIME_MS 225.2181
+
+=== ibm01 flowwalker EE dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000852823 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.789936 ms
+FW_SAMPLE_TIME_MS 42.7899
+
+=== ibm01 ours WE_a1 wee_packed 5
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.87 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 1.785 ms
+  CUDA event elapsed       : 1.775 ms
+  logical throughput (evt) : 13.792 GSteps/s
+  recorded on a 1-hop nbr  : 3.519e+06 (14.37%)
+  neighbour pairs sampled  : 216943 / 218366
+
+=== ibm01 flowwalker WE_a1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00105691 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:224.914074 ms
+FW_SAMPLE_TIME_MS 224.9141
+
+=== ibm01 flowwalker WE_a1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00114298 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.114973 ms
+FW_SAMPLE_TIME_MS 42.1150
+
+=== ibm01 ours a-1 wee_packed 5
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 1.87 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 1.747 ms
+  CUDA event elapsed       : 1.735 ms
+  logical throughput (evt) : 14.114 GSteps/s
+  recorded on a 1-hop nbr  : 3.997e+06 (16.32%)
+  neighbour pairs sampled  : 189674 / 218366
+
+=== ibm01 flowwalker a-1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000983953 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:222.558022 ms
+FW_SAMPLE_TIME_MS 222.5580
+
+=== ibm01 flowwalker a-1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00113893 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.008162 ms
+FW_SAMPLE_TIME_MS 42.0082
+
+=== ibm01 ours edvw_deg1 wee_packed 5
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 8.91 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 2.611 ms
+  CUDA event elapsed       : 2.601 ms
+  logical throughput (evt) : 9.413 GSteps/s
+  recorded on a 1-hop nbr  : 2.818e+06 (11.51%)
+  neighbour pairs sampled  : 210628 / 218366
+  exact-scan fallbacks     : 65232 (2.66e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00107694 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.450993 ms
+FW_SAMPLE_TIME_MS 225.4510
+
+=== ibm01 flowwalker edvw_deg1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.00106502 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:42.874098 ms
+FW_SAMPLE_TIME_MS 42.8741
+
+=== ibm01 ours edvw_deg-2_a1 wee_packed 5
+Loading wee/data/ibm01.hgr ...
+  12752 vertices, 14111 hyperedges, 50566 pins, max |e| = 42, 1-hop pairs 218366
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 3.69 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 2.371 ms
+  CUDA event elapsed       : 2.354 ms
+  logical throughput (evt) : 10.399 GSteps/s
+  recorded on a 1-hop nbr  : 3.531e+06 (14.42%)
+  neighbour pairs sampled  : 216229 / 218366
+  exact-scan fallbacks     : 133759 (5.46e-03 of steps)
+
+=== ibm01 flowwalker edvw_deg-2_a1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000793934 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:223.334074 ms
+FW_SAMPLE_TIME_MS 223.3341
+
+=== ibm01 flowwalker edvw_deg-2_a1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000882149 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:41.635036 ms
+FW_SAMPLE_TIME_MS 41.6350
+
+=== ibm02 ours EE ee_walk 1
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 2.249 ms
+  CUDA event elapsed       : 2.236 ms
+  logical throughput (wall): 16.735 GSteps/s
+  logical throughput (evt) : 16.829 GSteps/s
+  recorded throughput      : 1.462 GRecords/s
+  walk budget              : 3.763e+07 steps
+  recorded on a 1-hop nbr  : 3.287e+06 (8.73%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 576931 / 686818 (84.00%)
+
+=== ibm02 ours EE wee_packed 1
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 3.416 ms
+  CUDA event elapsed       : 3.403 ms
+  logical throughput (evt) : 11.058 GSteps/s
+  recorded on a 1-hop nbr  : 3.288e+06 (8.74%)
+  neighbour pairs sampled  : 577881 / 686818
+
+=== ibm02 flowwalker EE zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00169086 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:353.091955 ms
+FW_SAMPLE_TIME_MS 353.0920
+
+=== ibm02 flowwalker EE dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.0013051 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.074196 ms
+FW_SAMPLE_TIME_MS 75.0742
+
+=== ibm02 ours WE_a1 wee_packed 1
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.21 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 3.056 ms
+  CUDA event elapsed       : 3.045 ms
+  logical throughput (evt) : 12.358 GSteps/s
+  recorded on a 1-hop nbr  : 5.193e+06 (13.80%)
+  neighbour pairs sampled  : 668369 / 686818
+
+=== ibm02 flowwalker WE_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00157905 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:344.798088 ms
+FW_SAMPLE_TIME_MS 344.7981
+
+=== ibm02 flowwalker WE_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00155592 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:77.188969 ms
+FW_SAMPLE_TIME_MS 77.1890
+
+=== ibm02 ours a-1 wee_packed 1
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.16 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 3.206 ms
+  CUDA event elapsed       : 3.195 ms
+  logical throughput (evt) : 11.777 GSteps/s
+  recorded on a 1-hop nbr  : 4.686e+06 (12.45%)
+  neighbour pairs sampled  : 415247 / 686818
+
+=== ibm02 flowwalker a-1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.0015409 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:349.930048 ms
+FW_SAMPLE_TIME_MS 349.9300
+
+=== ibm02 flowwalker a-1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00161314 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:72.722912 ms
+FW_SAMPLE_TIME_MS 72.7229
+
+=== ibm02 ours edvw_deg1 wee_packed 1
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.58 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 4.408 ms
+  CUDA event elapsed       : 4.398 ms
+  logical throughput (evt) : 8.556 GSteps/s
+  recorded on a 1-hop nbr  : 3.276e+06 (8.70%)
+  neighbour pairs sampled  : 564028 / 686818
+  exact-scan fallbacks     : 78832 (2.09e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00157499 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:352.861166 ms
+FW_SAMPLE_TIME_MS 352.8612
+
+=== ibm02 flowwalker edvw_deg1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00159311 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.270891 ms
+FW_SAMPLE_TIME_MS 75.2709
+
+=== ibm02 ours edvw_deg-2_a1 wee_packed 1
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 5.23 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 3.779 ms
+  CUDA event elapsed       : 3.769 ms
+  logical throughput (evt) : 9.986 GSteps/s
+  recorded on a 1-hop nbr  : 6.092e+06 (16.19%)
+  neighbour pairs sampled  : 664027 / 686818
+  exact-scan fallbacks     : 78903 (2.10e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg-2_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00130391 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:345.979214 ms
+FW_SAMPLE_TIME_MS 345.9792
+
+=== ibm02 flowwalker edvw_deg-2_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.000987053 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:74.223042 ms
+FW_SAMPLE_TIME_MS 74.2230
+
+=== ibm02 ours EE ee_walk 2
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 2.260 ms
+  CUDA event elapsed       : 2.244 ms
+  logical throughput (wall): 16.655 GSteps/s
+  logical throughput (evt) : 16.768 GSteps/s
+  recorded throughput      : 1.456 GRecords/s
+  walk budget              : 3.763e+07 steps
+  recorded on a 1-hop nbr  : 3.291e+06 (8.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 577680 / 686818 (84.11%)
+
+=== ibm02 ours EE wee_packed 2
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.29 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 3.409 ms
+  CUDA event elapsed       : 3.391 ms
+  logical throughput (evt) : 11.099 GSteps/s
+  recorded on a 1-hop nbr  : 3.293e+06 (8.75%)
+  neighbour pairs sampled  : 578068 / 686818
+
+=== ibm02 flowwalker EE zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.000978947 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:353.244781 ms
+FW_SAMPLE_TIME_MS 353.2448
+
+=== ibm02 flowwalker EE dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00162888 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.147867 ms
+FW_SAMPLE_TIME_MS 75.1479
+
+=== ibm02 ours WE_a1 wee_packed 2
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.97 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 3.071 ms
+  CUDA event elapsed       : 3.059 ms
+  logical throughput (evt) : 12.303 GSteps/s
+  recorded on a 1-hop nbr  : 5.190e+06 (13.79%)
+  neighbour pairs sampled  : 668077 / 686818
+
+=== ibm02 flowwalker WE_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.0016439 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:344.993114 ms
+FW_SAMPLE_TIME_MS 344.9931
+
+=== ibm02 flowwalker WE_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00172782 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:77.512026 ms
+FW_SAMPLE_TIME_MS 77.5120
+
+=== ibm02 ours a-1 wee_packed 2
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.68 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 3.221 ms
+  CUDA event elapsed       : 3.203 ms
+  logical throughput (evt) : 11.748 GSteps/s
+  recorded on a 1-hop nbr  : 4.686e+06 (12.45%)
+  neighbour pairs sampled  : 414975 / 686818
+
+=== ibm02 flowwalker a-1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00107598 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:349.836111 ms
+FW_SAMPLE_TIME_MS 349.8361
+
+=== ibm02 flowwalker a-1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00159121 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:72.857141 ms
+FW_SAMPLE_TIME_MS 72.8571
+
+=== ibm02 ours edvw_deg1 wee_packed 2
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 5.28 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 4.424 ms
+  CUDA event elapsed       : 4.414 ms
+  logical throughput (evt) : 8.526 GSteps/s
+  recorded on a 1-hop nbr  : 3.270e+06 (8.69%)
+  neighbour pairs sampled  : 563846 / 686818
+  exact-scan fallbacks     : 79462 (2.11e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00144196 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:352.806091 ms
+FW_SAMPLE_TIME_MS 352.8061
+
+=== ibm02 flowwalker edvw_deg1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00126696 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.320005 ms
+FW_SAMPLE_TIME_MS 75.3200
+
+=== ibm02 ours edvw_deg-2_a1 wee_packed 2
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 5.35 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 3.784 ms
+  CUDA event elapsed       : 3.767 ms
+  logical throughput (evt) : 9.991 GSteps/s
+  recorded on a 1-hop nbr  : 6.101e+06 (16.21%)
+  neighbour pairs sampled  : 663888 / 686818
+  exact-scan fallbacks     : 79076 (2.10e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg-2_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00144696 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:346.076965 ms
+FW_SAMPLE_TIME_MS 346.0770
+
+=== ibm02 flowwalker edvw_deg-2_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00175905 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:73.571920 ms
+FW_SAMPLE_TIME_MS 73.5719
+
+=== ibm02 ours EE ee_walk 3
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 2.249 ms
+  CUDA event elapsed       : 2.238 ms
+  logical throughput (wall): 16.735 GSteps/s
+  logical throughput (evt) : 16.820 GSteps/s
+  recorded throughput      : 1.463 GRecords/s
+  walk budget              : 3.763e+07 steps
+  recorded on a 1-hop nbr  : 3.290e+06 (8.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 577621 / 686818 (84.10%)
+
+=== ibm02 ours EE wee_packed 3
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 3.400 ms
+  CUDA event elapsed       : 3.389 ms
+  logical throughput (evt) : 11.104 GSteps/s
+  recorded on a 1-hop nbr  : 3.289e+06 (8.74%)
+  neighbour pairs sampled  : 578143 / 686818
+
+=== ibm02 flowwalker EE zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00173497 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:353.198051 ms
+FW_SAMPLE_TIME_MS 353.1981
+
+=== ibm02 flowwalker EE dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.0014801 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:74.846983 ms
+FW_SAMPLE_TIME_MS 74.8470
+
+=== ibm02 ours WE_a1 wee_packed 3
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.46 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 3.055 ms
+  CUDA event elapsed       : 3.044 ms
+  logical throughput (evt) : 12.365 GSteps/s
+  recorded on a 1-hop nbr  : 5.188e+06 (13.79%)
+  neighbour pairs sampled  : 668170 / 686818
+
+=== ibm02 flowwalker WE_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00171709 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:345.468044 ms
+FW_SAMPLE_TIME_MS 345.4680
+
+=== ibm02 flowwalker WE_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00139308 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:77.741861 ms
+FW_SAMPLE_TIME_MS 77.7419
+
+=== ibm02 ours a-1 wee_packed 3
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 5.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 3.212 ms
+  CUDA event elapsed       : 3.200 ms
+  logical throughput (evt) : 11.760 GSteps/s
+  recorded on a 1-hop nbr  : 4.687e+06 (12.45%)
+  neighbour pairs sampled  : 414516 / 686818
+
+=== ibm02 flowwalker a-1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00125194 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:349.975824 ms
+FW_SAMPLE_TIME_MS 349.9758
+
+=== ibm02 flowwalker a-1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00156093 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:72.824001 ms
+FW_SAMPLE_TIME_MS 72.8240
+
+=== ibm02 ours edvw_deg1 wee_packed 3
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.32 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 4.468 ms
+  CUDA event elapsed       : 4.457 ms
+  logical throughput (evt) : 8.443 GSteps/s
+  recorded on a 1-hop nbr  : 3.273e+06 (8.70%)
+  neighbour pairs sampled  : 564211 / 686818
+  exact-scan fallbacks     : 79556 (2.11e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.001508 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:352.857828 ms
+FW_SAMPLE_TIME_MS 352.8578
+
+=== ibm02 flowwalker edvw_deg1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00173593 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.258017 ms
+FW_SAMPLE_TIME_MS 75.2580
+
+=== ibm02 ours edvw_deg-2_a1 wee_packed 3
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 5.38 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 3.761 ms
+  CUDA event elapsed       : 3.750 ms
+  logical throughput (evt) : 10.035 GSteps/s
+  recorded on a 1-hop nbr  : 6.101e+06 (16.21%)
+  neighbour pairs sampled  : 663831 / 686818
+  exact-scan fallbacks     : 79358 (2.11e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg-2_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00128603 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:345.926046 ms
+FW_SAMPLE_TIME_MS 345.9260
+
+=== ibm02 flowwalker edvw_deg-2_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00156784 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:74.060202 ms
+FW_SAMPLE_TIME_MS 74.0602
+
+=== ibm02 ours EE ee_walk 4
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 2.241 ms
+  CUDA event elapsed       : 2.230 ms
+  logical throughput (wall): 16.790 GSteps/s
+  logical throughput (evt) : 16.880 GSteps/s
+  recorded throughput      : 1.467 GRecords/s
+  walk budget              : 3.763e+07 steps
+  recorded on a 1-hop nbr  : 3.288e+06 (8.74%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 578176 / 686818 (84.18%)
+
+=== ibm02 ours EE wee_packed 4
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.14 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 3.410 ms
+  CUDA event elapsed       : 3.400 ms
+  logical throughput (evt) : 11.068 GSteps/s
+  recorded on a 1-hop nbr  : 3.292e+06 (8.75%)
+  neighbour pairs sampled  : 578269 / 686818
+
+=== ibm02 flowwalker EE zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00166297 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:353.205919 ms
+FW_SAMPLE_TIME_MS 353.2059
+
+=== ibm02 flowwalker EE dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.0012548 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.240850 ms
+FW_SAMPLE_TIME_MS 75.2409
+
+=== ibm02 ours WE_a1 wee_packed 4
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.85 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 3.046 ms
+  CUDA event elapsed       : 3.035 ms
+  logical throughput (evt) : 12.401 GSteps/s
+  recorded on a 1-hop nbr  : 5.191e+06 (13.79%)
+  neighbour pairs sampled  : 667993 / 686818
+
+=== ibm02 flowwalker WE_a1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.001055 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:344.935894 ms
+FW_SAMPLE_TIME_MS 344.9359
+
+=== ibm02 flowwalker WE_a1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00154495 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:77.425003 ms
+FW_SAMPLE_TIME_MS 77.4250
+
+=== ibm02 ours a-1 wee_packed 4
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.60 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 3.219 ms
+  CUDA event elapsed       : 3.201 ms
+  logical throughput (evt) : 11.757 GSteps/s
+  recorded on a 1-hop nbr  : 4.689e+06 (12.46%)
+  neighbour pairs sampled  : 414950 / 686818
+
+=== ibm02 flowwalker a-1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00107598 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:349.935055 ms
+FW_SAMPLE_TIME_MS 349.9351
+
+=== ibm02 flowwalker a-1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.000967979 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:72.758913 ms
+FW_SAMPLE_TIME_MS 72.7589
+
+=== ibm02 ours edvw_deg1 wee_packed 4
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.40 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 4.464 ms
+  CUDA event elapsed       : 4.447 ms
+  logical throughput (evt) : 8.463 GSteps/s
+  recorded on a 1-hop nbr  : 3.275e+06 (8.70%)
+  neighbour pairs sampled  : 563928 / 686818
+  exact-scan fallbacks     : 80239 (2.13e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00117707 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:352.697849 ms
+FW_SAMPLE_TIME_MS 352.6978
+
+=== ibm02 flowwalker edvw_deg1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00177288 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.366020 ms
+FW_SAMPLE_TIME_MS 75.3660
+
+=== ibm02 ours edvw_deg-2_a1 wee_packed 4
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 20.70 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 3.807 ms
+  CUDA event elapsed       : 3.792 ms
+  logical throughput (evt) : 9.925 GSteps/s
+  recorded on a 1-hop nbr  : 6.097e+06 (16.20%)
+  neighbour pairs sampled  : 663949 / 686818
+  exact-scan fallbacks     : 79226 (2.11e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg-2_a1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00152993 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:345.877886 ms
+FW_SAMPLE_TIME_MS 345.8779
+
+=== ibm02 flowwalker edvw_deg-2_a1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00156212 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:74.248075 ms
+FW_SAMPLE_TIME_MS 74.2481
+
+=== ibm02 ours EE ee_walk 5
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134
+  1-hop neighbour pairs: 686818
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 2.254 ms
+  CUDA event elapsed       : 2.242 ms
+  logical throughput (wall): 16.695 GSteps/s
+  logical throughput (evt) : 16.788 GSteps/s
+  recorded throughput      : 1.461 GRecords/s
+  walk budget              : 3.763e+07 steps
+  recorded on a 1-hop nbr  : 3.294e+06 (8.75%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 578380 / 686818 (84.21%)
+
+=== ibm02 ours EE wee_packed 5
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.99 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 3.424 ms
+  CUDA event elapsed       : 3.413 ms
+  logical throughput (evt) : 11.027 GSteps/s
+  recorded on a 1-hop nbr  : 3.295e+06 (8.75%)
+  neighbour pairs sampled  : 578663 / 686818
+
+=== ibm02 flowwalker EE zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00160289 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:353.313923 ms
+FW_SAMPLE_TIME_MS 353.3139
+
+=== ibm02 flowwalker EE dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00164485 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.221062 ms
+FW_SAMPLE_TIME_MS 75.2211
+
+=== ibm02 ours WE_a1 wee_packed 5
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 5.14 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 3.045 ms
+  CUDA event elapsed       : 3.033 ms
+  logical throughput (evt) : 12.407 GSteps/s
+  recorded on a 1-hop nbr  : 5.194e+06 (13.80%)
+  neighbour pairs sampled  : 667987 / 686818
+
+=== ibm02 flowwalker WE_a1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00127387 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:344.935894 ms
+FW_SAMPLE_TIME_MS 344.9359
+
+=== ibm02 flowwalker WE_a1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00151491 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:77.434063 ms
+FW_SAMPLE_TIME_MS 77.4341
+
+=== ibm02 ours a-1 wee_packed 5
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 13.46 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 3.253 ms
+  CUDA event elapsed       : 3.240 ms
+  logical throughput (evt) : 11.617 GSteps/s
+  recorded on a 1-hop nbr  : 4.682e+06 (12.44%)
+  neighbour pairs sampled  : 415340 / 686818
+
+=== ibm02 flowwalker a-1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.001719 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:350.136995 ms
+FW_SAMPLE_TIME_MS 350.1370
+
+=== ibm02 flowwalker a-1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00163412 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:72.673082 ms
+FW_SAMPLE_TIME_MS 72.6731
+
+=== ibm02 ours edvw_deg1 wee_packed 5
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 4.25 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 4.491 ms
+  CUDA event elapsed       : 4.480 ms
+  logical throughput (evt) : 8.400 GSteps/s
+  recorded on a 1-hop nbr  : 3.270e+06 (8.69%)
+  neighbour pairs sampled  : 564049 / 686818
+  exact-scan fallbacks     : 79345 (2.11e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00145006 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:352.771997 ms
+FW_SAMPLE_TIME_MS 352.7720
+
+=== ibm02 flowwalker edvw_deg1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00152111 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:75.361013 ms
+FW_SAMPLE_TIME_MS 75.3610
+
+=== ibm02 ours edvw_deg-2_a1 wee_packed 5
+Loading wee/data/ibm02.hgr ...
+  19601 vertices, 19584 hyperedges, 81199 pins, max |e| = 134, 1-hop pairs 686818
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 26.82 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 3.810 ms
+  CUDA event elapsed       : 3.797 ms
+  logical throughput (evt) : 9.911 GSteps/s
+  recorded on a 1-hop nbr  : 6.101e+06 (16.21%)
+  neighbour pairs sampled  : 664108 / 686818
+  exact-scan fallbacks     : 78945 (2.10e-03 of steps)
+
+=== ibm02 flowwalker edvw_deg-2_a1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00162005 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:346.182108 ms
+FW_SAMPLE_TIME_MS 346.1821
+
+=== ibm02 flowwalker edvw_deg-2_a1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00132799 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:74.305058 ms
+FW_SAMPLE_TIME_MS 74.3051
+
+=== ibm03 ours EE ee_walk 1
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 2.836 ms
+  CUDA event elapsed       : 2.824 ms
+  logical throughput (wall): 15.662 GSteps/s
+  logical throughput (evt) : 15.732 GSteps/s
+  recorded throughput      : 1.447 GRecords/s
+  walk budget              : 4.442e+07 steps
+  recorded on a 1-hop nbr  : 4.104e+06 (9.24%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 391346 / 412138 (94.96%)
+
+=== ibm03 ours EE wee_packed 1
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.43 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 4.167 ms
+  CUDA event elapsed       : 4.157 ms
+  logical throughput (evt) : 10.685 GSteps/s
+  recorded on a 1-hop nbr  : 4.111e+06 (9.25%)
+  neighbour pairs sampled  : 391691 / 412138
+
+=== ibm03 flowwalker EE zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00193596 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.048880 ms
+FW_SAMPLE_TIME_MS 421.0489
+
+=== ibm03 flowwalker EE dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00184989 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:92.611074 ms
+FW_SAMPLE_TIME_MS 92.6111
+
+=== ibm03 ours WE_a1 wee_packed 1
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.59 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 3.924 ms
+  CUDA event elapsed       : 3.909 ms
+  logical throughput (evt) : 11.365 GSteps/s
+  recorded on a 1-hop nbr  : 4.758e+06 (10.71%)
+  neighbour pairs sampled  : 404719 / 412138
+
+=== ibm03 flowwalker WE_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00181484 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.301842 ms
+FW_SAMPLE_TIME_MS 421.3018
+
+=== ibm03 flowwalker WE_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00200796 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.555025 ms
+FW_SAMPLE_TIME_MS 89.5550
+
+=== ibm03 ours a-1 wee_packed 1
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.76 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 3.781 ms
+  CUDA event elapsed       : 3.768 ms
+  logical throughput (evt) : 11.790 GSteps/s
+  recorded on a 1-hop nbr  : 6.267e+06 (14.11%)
+  neighbour pairs sampled  : 329901 / 412138
+
+=== ibm03 flowwalker a-1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00154805 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:415.677071 ms
+FW_SAMPLE_TIME_MS 415.6771
+
+=== ibm03 flowwalker a-1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00194216 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.803934 ms
+FW_SAMPLE_TIME_MS 89.8039
+
+=== ibm03 ours edvw_deg1 wee_packed 1
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 5.63 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 5.888 ms
+  CUDA event elapsed       : 5.876 ms
+  logical throughput (evt) : 7.560 GSteps/s
+  recorded on a 1-hop nbr  : 4.106e+06 (9.24%)
+  neighbour pairs sampled  : 377818 / 412138
+  exact-scan fallbacks     : 579731 (1.31e-02 of steps)
+
+=== ibm03 flowwalker edvw_deg1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.0018611 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:414.742947 ms
+FW_SAMPLE_TIME_MS 414.7429
+
+=== ibm03 flowwalker edvw_deg1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00147796 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:91.746092 ms
+FW_SAMPLE_TIME_MS 91.7461
+
+=== ibm03 ours edvw_deg-2_a1 wee_packed 1
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 7.36 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 5.042 ms
+  CUDA event elapsed       : 5.032 ms
+  logical throughput (evt) : 8.828 GSteps/s
+  recorded on a 1-hop nbr  : 5.306e+06 (11.95%)
+  neighbour pairs sampled  : 396069 / 412138
+  exact-scan fallbacks     : 429262 (9.66e-03 of steps)
+
+=== ibm03 flowwalker edvw_deg-2_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00195789 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:419.596910 ms
+FW_SAMPLE_TIME_MS 419.5969
+
+=== ibm03 flowwalker edvw_deg-2_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00206614 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:88.952065 ms
+FW_SAMPLE_TIME_MS 88.9521
+
+=== ibm03 ours EE ee_walk 2
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 2.833 ms
+  CUDA event elapsed       : 2.822 ms
+  logical throughput (wall): 15.680 GSteps/s
+  logical throughput (evt) : 15.741 GSteps/s
+  recorded throughput      : 1.448 GRecords/s
+  walk budget              : 4.442e+07 steps
+  recorded on a 1-hop nbr  : 4.102e+06 (9.23%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 391389 / 412138 (94.97%)
+
+=== ibm03 ours EE wee_packed 2
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 4.170 ms
+  CUDA event elapsed       : 4.152 ms
+  logical throughput (evt) : 10.698 GSteps/s
+  recorded on a 1-hop nbr  : 4.107e+06 (9.25%)
+  neighbour pairs sampled  : 391726 / 412138
+
+=== ibm03 flowwalker EE zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00189304 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.218872 ms
+FW_SAMPLE_TIME_MS 421.2189
+
+=== ibm03 flowwalker EE dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00206804 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:92.823982 ms
+FW_SAMPLE_TIME_MS 92.8240
+
+=== ibm03 ours WE_a1 wee_packed 2
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.55 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 3.947 ms
+  CUDA event elapsed       : 3.936 ms
+  logical throughput (evt) : 11.286 GSteps/s
+  recorded on a 1-hop nbr  : 4.748e+06 (10.69%)
+  neighbour pairs sampled  : 404661 / 412138
+
+=== ibm03 flowwalker WE_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00144911 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.143055 ms
+FW_SAMPLE_TIME_MS 421.1431
+
+=== ibm03 flowwalker WE_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00206208 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.440107 ms
+FW_SAMPLE_TIME_MS 89.4401
+
+=== ibm03 ours a-1 wee_packed 2
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 4.17 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 3.765 ms
+  CUDA event elapsed       : 3.754 ms
+  logical throughput (evt) : 11.831 GSteps/s
+  recorded on a 1-hop nbr  : 6.270e+06 (14.11%)
+  neighbour pairs sampled  : 330207 / 412138
+
+=== ibm03 flowwalker a-1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00192499 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:415.696144 ms
+FW_SAMPLE_TIME_MS 415.6961
+
+=== ibm03 flowwalker a-1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00153899 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.736938 ms
+FW_SAMPLE_TIME_MS 89.7369
+
+=== ibm03 ours edvw_deg1 wee_packed 2
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.06 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 5.900 ms
+  CUDA event elapsed       : 5.890 ms
+  logical throughput (evt) : 7.542 GSteps/s
+  recorded on a 1-hop nbr  : 4.110e+06 (9.25%)
+  neighbour pairs sampled  : 377769 / 412138
+  exact-scan fallbacks     : 579482 (1.30e-02 of steps)
+
+=== ibm03 flowwalker edvw_deg1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00152612 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:415.185928 ms
+FW_SAMPLE_TIME_MS 415.1859
+
+=== ibm03 flowwalker edvw_deg1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.0015862 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:91.691017 ms
+FW_SAMPLE_TIME_MS 91.6910
+
+=== ibm03 ours edvw_deg-2_a1 wee_packed 2
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 7.02 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 5.061 ms
+  CUDA event elapsed       : 5.050 ms
+  logical throughput (evt) : 8.796 GSteps/s
+  recorded on a 1-hop nbr  : 5.301e+06 (11.93%)
+  neighbour pairs sampled  : 395969 / 412138
+  exact-scan fallbacks     : 428791 (9.65e-03 of steps)
+
+=== ibm03 flowwalker edvw_deg-2_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00200701 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:419.487000 ms
+FW_SAMPLE_TIME_MS 419.4870
+
+=== ibm03 flowwalker edvw_deg-2_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00193501 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:88.650942 ms
+FW_SAMPLE_TIME_MS 88.6509
+
+=== ibm03 ours EE ee_walk 3
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 2.833 ms
+  CUDA event elapsed       : 2.822 ms
+  logical throughput (wall): 15.679 GSteps/s
+  logical throughput (evt) : 15.739 GSteps/s
+  recorded throughput      : 1.449 GRecords/s
+  walk budget              : 4.442e+07 steps
+  recorded on a 1-hop nbr  : 4.104e+06 (9.24%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 391526 / 412138 (95.00%)
+
+=== ibm03 ours EE wee_packed 3
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.49 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 4.206 ms
+  CUDA event elapsed       : 4.193 ms
+  logical throughput (evt) : 10.594 GSteps/s
+  recorded on a 1-hop nbr  : 4.108e+06 (9.25%)
+  neighbour pairs sampled  : 391593 / 412138
+
+=== ibm03 flowwalker EE zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00195909 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.110868 ms
+FW_SAMPLE_TIME_MS 421.1109
+
+=== ibm03 flowwalker EE dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00181198 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:92.601061 ms
+FW_SAMPLE_TIME_MS 92.6011
+
+=== ibm03 ours WE_a1 wee_packed 3
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.63 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 3.946 ms
+  CUDA event elapsed       : 3.936 ms
+  logical throughput (evt) : 11.287 GSteps/s
+  recorded on a 1-hop nbr  : 4.757e+06 (10.71%)
+  neighbour pairs sampled  : 404844 / 412138
+
+=== ibm03 flowwalker WE_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.0016458 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.213150 ms
+FW_SAMPLE_TIME_MS 421.2132
+
+=== ibm03 flowwalker WE_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00202203 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.529991 ms
+FW_SAMPLE_TIME_MS 89.5300
+
+=== ibm03 ours a-1 wee_packed 3
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 3.69 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 3.768 ms
+  CUDA event elapsed       : 3.756 ms
+  logical throughput (evt) : 11.826 GSteps/s
+  recorded on a 1-hop nbr  : 6.273e+06 (14.12%)
+  neighbour pairs sampled  : 329733 / 412138
+
+=== ibm03 flowwalker a-1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00200915 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:415.740967 ms
+FW_SAMPLE_TIME_MS 415.7410
+
+=== ibm03 flowwalker a-1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00191879 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.900970 ms
+FW_SAMPLE_TIME_MS 89.9010
+
+=== ibm03 ours edvw_deg1 wee_packed 3
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 8.69 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 5.931 ms
+  CUDA event elapsed       : 5.911 ms
+  logical throughput (evt) : 7.515 GSteps/s
+  recorded on a 1-hop nbr  : 4.110e+06 (9.25%)
+  neighbour pairs sampled  : 377710 / 412138
+  exact-scan fallbacks     : 579827 (1.31e-02 of steps)
+
+=== ibm03 flowwalker edvw_deg1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00176811 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:414.715052 ms
+FW_SAMPLE_TIME_MS 414.7151
+
+=== ibm03 flowwalker edvw_deg1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00184298 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:91.751099 ms
+FW_SAMPLE_TIME_MS 91.7511
+
+=== ibm03 ours edvw_deg-2_a1 wee_packed 3
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 12.43 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 5.042 ms
+  CUDA event elapsed       : 5.030 ms
+  logical throughput (evt) : 8.831 GSteps/s
+  recorded on a 1-hop nbr  : 5.306e+06 (11.95%)
+  neighbour pairs sampled  : 396189 / 412138
+  exact-scan fallbacks     : 428728 (9.65e-03 of steps)
+
+=== ibm03 flowwalker edvw_deg-2_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00172901 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:419.342995 ms
+FW_SAMPLE_TIME_MS 419.3430
+
+=== ibm03 flowwalker edvw_deg-2_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.001477 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:88.615894 ms
+FW_SAMPLE_TIME_MS 88.6159
+
+=== ibm03 ours EE ee_walk 4
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 2.849 ms
+  CUDA event elapsed       : 2.835 ms
+  logical throughput (wall): 15.590 GSteps/s
+  logical throughput (evt) : 15.670 GSteps/s
+  recorded throughput      : 1.442 GRecords/s
+  walk budget              : 4.442e+07 steps
+  recorded on a 1-hop nbr  : 4.109e+06 (9.25%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 391611 / 412138 (95.02%)
+
+=== ibm03 ours EE wee_packed 4
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.50 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 4.178 ms
+  CUDA event elapsed       : 4.167 ms
+  logical throughput (evt) : 10.660 GSteps/s
+  recorded on a 1-hop nbr  : 4.107e+06 (9.25%)
+  neighbour pairs sampled  : 391375 / 412138
+
+=== ibm03 flowwalker EE zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00137591 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.108007 ms
+FW_SAMPLE_TIME_MS 421.1080
+
+=== ibm03 flowwalker EE dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00156498 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:92.770815 ms
+FW_SAMPLE_TIME_MS 92.7708
+
+=== ibm03 ours WE_a1 wee_packed 4
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 10.18 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 3.919 ms
+  CUDA event elapsed       : 3.909 ms
+  logical throughput (evt) : 11.365 GSteps/s
+  recorded on a 1-hop nbr  : 4.758e+06 (10.71%)
+  neighbour pairs sampled  : 404709 / 412138
+
+=== ibm03 flowwalker WE_a1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00202203 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.350956 ms
+FW_SAMPLE_TIME_MS 421.3510
+
+=== ibm03 flowwalker WE_a1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00175905 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.457989 ms
+FW_SAMPLE_TIME_MS 89.4580
+
+=== ibm03 ours a-1 wee_packed 4
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 6.61 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 3.761 ms
+  CUDA event elapsed       : 3.744 ms
+  logical throughput (evt) : 11.864 GSteps/s
+  recorded on a 1-hop nbr  : 6.280e+06 (14.14%)
+  neighbour pairs sampled  : 329802 / 412138
+
+=== ibm03 flowwalker a-1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00199389 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:416.046143 ms
+FW_SAMPLE_TIME_MS 416.0461
+
+=== ibm03 flowwalker a-1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00195312 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.960098 ms
+FW_SAMPLE_TIME_MS 89.9601
+
+=== ibm03 ours edvw_deg1 wee_packed 4
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.27 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 5.932 ms
+  CUDA event elapsed       : 5.920 ms
+  logical throughput (evt) : 7.504 GSteps/s
+  recorded on a 1-hop nbr  : 4.114e+06 (9.26%)
+  neighbour pairs sampled  : 377559 / 412138
+  exact-scan fallbacks     : 581186 (1.31e-02 of steps)
+
+=== ibm03 flowwalker edvw_deg1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00172186 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:414.981127 ms
+FW_SAMPLE_TIME_MS 414.9811
+
+=== ibm03 flowwalker edvw_deg1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00171304 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:91.801882 ms
+FW_SAMPLE_TIME_MS 91.8019
+
+=== ibm03 ours edvw_deg-2_a1 wee_packed 4
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 9.24 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=46
+  wall time (timed workflow): 5.036 ms
+  CUDA event elapsed       : 5.025 ms
+  logical throughput (evt) : 8.840 GSteps/s
+  recorded on a 1-hop nbr  : 5.320e+06 (11.98%)
+  neighbour pairs sampled  : 396057 / 412138
+  exact-scan fallbacks     : 429947 (9.68e-03 of steps)
+
+=== ibm03 flowwalker edvw_deg-2_a1 zprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00174403 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:419.298887 ms
+FW_SAMPLE_TIME_MS 419.2989
+
+=== ibm03 flowwalker edvw_deg-2_a1 dprs 4
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00191998 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:88.583946 ms
+FW_SAMPLE_TIME_MS 88.5839
+
+=== ibm03 ours EE ee_walk 5
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55
+  1-hop neighbour pairs: 412138
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 2.848 ms
+  CUDA event elapsed       : 2.837 ms
+  logical throughput (wall): 15.596 GSteps/s
+  logical throughput (evt) : 15.658 GSteps/s
+  recorded throughput      : 1.441 GRecords/s
+  walk budget              : 4.442e+07 steps
+  recorded on a 1-hop nbr  : 4.104e+06 (9.24%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 391769 / 412138 (95.06%)
+
+=== ibm03 ours EE wee_packed 5
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 2.59 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 4.191 ms
+  CUDA event elapsed       : 4.179 ms
+  logical throughput (evt) : 10.628 GSteps/s
+  recorded on a 1-hop nbr  : 4.110e+06 (9.25%)
+  neighbour pairs sampled  : 391549 / 412138
+
+=== ibm03 flowwalker EE zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.0019989 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:420.956850 ms
+FW_SAMPLE_TIME_MS 420.9569
+
+=== ibm03 flowwalker EE dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00191593 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:92.564106 ms
+FW_SAMPLE_TIME_MS 92.5641
+
+=== ibm03 ours WE_a1 wee_packed 5
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 7.34 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 3.917 ms
+  CUDA event elapsed       : 3.906 ms
+  logical throughput (evt) : 11.372 GSteps/s
+  recorded on a 1-hop nbr  : 4.754e+06 (10.70%)
+  neighbour pairs sampled  : 404790 / 412138
+
+=== ibm03 flowwalker WE_a1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00174117 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.221972 ms
+FW_SAMPLE_TIME_MS 421.2220
+
+=== ibm03 flowwalker WE_a1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00191092 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.475870 ms
+FW_SAMPLE_TIME_MS 89.4759
+
+=== ibm03 ours a-1 wee_packed 5
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 8.47 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 3.739 ms
+  CUDA event elapsed       : 3.730 ms
+  logical throughput (evt) : 11.910 GSteps/s
+  recorded on a 1-hop nbr  : 6.277e+06 (14.13%)
+  neighbour pairs sampled  : 330004 / 412138
+
+=== ibm03 flowwalker a-1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00174999 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:415.596008 ms
+FW_SAMPLE_TIME_MS 415.5960
+
+=== ibm03 flowwalker a-1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00179601 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:89.725018 ms
+FW_SAMPLE_TIME_MS 89.7250
+
+=== ibm03 ours edvw_deg1 wee_packed 5
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 7.47 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 5.946 ms
+  CUDA event elapsed       : 5.921 ms
+  logical throughput (evt) : 7.503 GSteps/s
+  recorded on a 1-hop nbr  : 4.113e+06 (9.26%)
+  neighbour pairs sampled  : 377461 / 412138
+  exact-scan fallbacks     : 581075 (1.31e-02 of steps)
+
+=== ibm03 flowwalker edvw_deg1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00162506 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:415.135860 ms
+FW_SAMPLE_TIME_MS 415.1359
+
+=== ibm03 flowwalker edvw_deg1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00203204 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:91.747999 ms
+FW_SAMPLE_TIME_MS 91.7480
+
+=== ibm03 ours edvw_deg-2_a1 wee_packed 5
+Loading wee/data/ibm03.hgr ...
+  23136 vertices, 27401 hyperedges, 93573 pins, max |e| = 55, 1-hop pairs 412138
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 6.83 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=47
+  wall time (timed workflow): 5.056 ms
+  CUDA event elapsed       : 5.044 ms
+  logical throughput (evt) : 8.807 GSteps/s
+  recorded on a 1-hop nbr  : 5.313e+06 (11.96%)
+  neighbour pairs sampled  : 396236 / 412138
+  exact-scan fallbacks     : 429950 (9.68e-03 of steps)
+
+=== ibm03 flowwalker edvw_deg-2_a1 zprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00189018 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:419.442177 ms
+FW_SAMPLE_TIME_MS 419.4422
+
+=== ibm03 flowwalker edvw_deg-2_a1 dprs 5
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.0016861 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:88.656902 ms
+FW_SAMPLE_TIME_MS 88.6569
+
+=== Titan01 ours EE ee_walk 1
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 11.751 ms
+  CUDA event elapsed       : 11.741 ms
+  logical throughput (wall): 15.366 GSteps/s
+  logical throughput (evt) : 15.381 GSteps/s
+  recorded throughput      : 1.056 GRecords/s
+  walk budget              : 1.806e+08 steps
+  recorded on a 1-hop nbr  : 1.241e+07 (6.87%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 980739 / 1230904 (79.68%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ours EE wee_packed 1
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 9.98 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 23.991 ms
+  CUDA event elapsed       : 23.980 ms
+  logical throughput (evt) : 7.530 GSteps/s
+  recorded on a 1-hop nbr  : 1.241e+07 (6.87%)
+  neighbour pairs sampled  : 980669 / 1230904
+
+=== Titan01 flowwalker EE zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00707579 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:13654.461145 ms
+FW_SAMPLE_TIME_MS 13654.4611
+
+=== Titan01 flowwalker EE dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.0043571 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:21509.688854 ms
+FW_SAMPLE_TIME_MS 21509.6889
+
+=== Titan01 ours WE_a1 wee_packed 1
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 15.12 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 14.224 ms
+  CUDA event elapsed       : 14.212 ms
+  logical throughput (evt) : 12.706 GSteps/s
+  recorded on a 1-hop nbr  : 8.158e+06 (4.52%)
+  neighbour pairs sampled  : 641175 / 1230904
+
+=== Titan01 flowwalker WE_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.006953 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:82995.646000 ms
+FW_SAMPLE_TIME_MS 82995.6460
+
+=== Titan01 flowwalker WE_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00518298 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:134950.225830 ms
+FW_SAMPLE_TIME_MS 134950.2258
+
+=== Titan01 ours a-1 wee_packed 1
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 15.25 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 9.943 ms
+  CUDA event elapsed       : 9.933 ms
+  logical throughput (evt) : 18.179 GSteps/s
+  recorded on a 1-hop nbr  : 2.890e+07 (16.00%)
+  neighbour pairs sampled  : 777726 / 1230904
+
+=== Titan01 flowwalker a-1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00620198 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:1681.738853 ms
+FW_SAMPLE_TIME_MS 1681.7389
+
+=== Titan01 flowwalker a-1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00767398 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:404.757977 ms
+FW_SAMPLE_TIME_MS 404.7580
+
+=== Titan01 ours edvw_deg1 wee_packed 1
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 40.23 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 61.341 ms
+  CUDA event elapsed       : 61.330 ms
+  logical throughput (evt) : 2.944 GSteps/s
+  recorded on a 1-hop nbr  : 1.305e+07 (7.23%)
+  neighbour pairs sampled  : 974940 / 1230904
+  exact-scan fallbacks     : 213748 (1.18e-03 of steps)
+
+=== Titan01 flowwalker edvw_deg1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00676894 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:10424.177170 ms
+FW_SAMPLE_TIME_MS 10424.1772
+
+=== Titan01 flowwalker edvw_deg1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00641799 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:16067.516088 ms
+FW_SAMPLE_TIME_MS 16067.5161
+
+=== Titan01 ours edvw_deg-2_a1 wee_packed 1
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 41.03 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=43
+  wall time (timed workflow): 17.194 ms
+  CUDA event elapsed       : 17.177 ms
+  logical throughput (evt) : 10.513 GSteps/s
+  recorded on a 1-hop nbr  : 6.480e+06 (3.59%)
+  neighbour pairs sampled  : 624297 / 1230904
+  exact-scan fallbacks     : 40923 (2.27e-04 of steps)
+
+=== Titan01 flowwalker edvw_deg-2_a1 zprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00698304 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:87590.936184 ms
+FW_SAMPLE_TIME_MS 87590.9362
+
+=== Titan01 flowwalker edvw_deg-2_a1 dprs 1
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00672078 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:140886.100054 ms
+FW_SAMPLE_TIME_MS 140886.1001
+
+=== Titan01 ours EE ee_walk 2
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 11.803 ms
+  CUDA event elapsed       : 11.790 ms
+  logical throughput (wall): 15.299 GSteps/s
+  logical throughput (evt) : 15.316 GSteps/s
+  recorded throughput      : 1.049 GRecords/s
+  walk budget              : 1.806e+08 steps
+  recorded on a 1-hop nbr  : 1.239e+07 (6.86%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 980610 / 1230904 (79.67%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ours EE wee_packed 2
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 12.72 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 23.986 ms
+  CUDA event elapsed       : 23.975 ms
+  logical throughput (evt) : 7.532 GSteps/s
+  recorded on a 1-hop nbr  : 1.240e+07 (6.86%)
+  neighbour pairs sampled  : 981113 / 1230904
+
+=== Titan01 flowwalker EE zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00524402 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:13930.259943 ms
+FW_SAMPLE_TIME_MS 13930.2599
+
+=== Titan01 flowwalker EE dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00527716 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:21812.111855 ms
+FW_SAMPLE_TIME_MS 21812.1119
+
+=== Titan01 ours WE_a1 wee_packed 2
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 19.21 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 14.236 ms
+  CUDA event elapsed       : 14.226 ms
+  logical throughput (evt) : 12.693 GSteps/s
+  recorded on a 1-hop nbr  : 8.151e+06 (4.51%)
+  neighbour pairs sampled  : 641117 / 1230904
+
+=== Titan01 flowwalker WE_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00730419 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:83380.352020 ms
+FW_SAMPLE_TIME_MS 83380.3520
+
+=== Titan01 flowwalker WE_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00661492 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:135280.016899 ms
+FW_SAMPLE_TIME_MS 135280.0169
+
+=== Titan01 ours a-1 wee_packed 2
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 15.70 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 9.921 ms
+  CUDA event elapsed       : 9.911 ms
+  logical throughput (evt) : 18.220 GSteps/s
+  recorded on a 1-hop nbr  : 2.888e+07 (16.00%)
+  neighbour pairs sampled  : 777050 / 1230904
+
+=== Titan01 flowwalker a-1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00541091 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:1681.791067 ms
+FW_SAMPLE_TIME_MS 1681.7911
+
+=== Titan01 flowwalker a-1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00638199 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:403.985977 ms
+FW_SAMPLE_TIME_MS 403.9860
+
+=== Titan01 ours edvw_deg1 wee_packed 2
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 38.02 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 61.342 ms
+  CUDA event elapsed       : 61.332 ms
+  logical throughput (evt) : 2.944 GSteps/s
+  recorded on a 1-hop nbr  : 1.304e+07 (7.22%)
+  neighbour pairs sampled  : 975057 / 1230904
+  exact-scan fallbacks     : 212624 (1.18e-03 of steps)
+
+=== Titan01 flowwalker edvw_deg1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00639796 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:10442.002058 ms
+FW_SAMPLE_TIME_MS 10442.0021
+
+=== Titan01 flowwalker edvw_deg1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00663996 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:16083.585978 ms
+FW_SAMPLE_TIME_MS 16083.5860
+
+=== Titan01 ours edvw_deg-2_a1 wee_packed 2
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 27.71 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=44
+  wall time (timed workflow): 17.195 ms
+  CUDA event elapsed       : 17.185 ms
+  logical throughput (evt) : 10.508 GSteps/s
+  recorded on a 1-hop nbr  : 6.488e+06 (3.59%)
+  neighbour pairs sampled  : 624452 / 1230904
+  exact-scan fallbacks     : 40949 (2.27e-04 of steps)
+
+=== Titan01 flowwalker edvw_deg-2_a1 zprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00510001 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:87671.746969 ms
+FW_SAMPLE_TIME_MS 87671.7470
+
+=== Titan01 flowwalker edvw_deg-2_a1 dprs 2
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00666404 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:140621.562958 ms
+FW_SAMPLE_TIME_MS 140621.5630
+
+=== Titan01 ours EE ee_walk 3
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083
+  32 net(s) with |e| > 256 excluded from 1-hop neighbour lists
+        (they still steer the walk)
+  1-hop neighbour pairs: 1230904
+
+EE walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 11.754 ms
+  CUDA event elapsed       : 11.735 ms
+  logical throughput (wall): 15.364 GSteps/s
+  logical throughput (evt) : 15.387 GSteps/s
+  recorded throughput      : 1.055 GRecords/s
+  walk budget              : 1.806e+08 steps
+  recorded on a 1-hop nbr  : 1.239e+07 (6.86%)
+      the rest either restarted, or landed further than one hop
+  neighbour pairs sampled  : 980605 / 1230904 (79.67%)
+  vertices with no recorded visit: 2 (0.002%)
+
+=== Titan01 ours EE wee_packed 3
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=1 (uniform)
+  alias tables built in 11.26 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 24.003 ms
+  CUDA event elapsed       : 23.993 ms
+  logical throughput (evt) : 7.526 GSteps/s
+  recorded on a 1-hop nbr  : 1.240e+07 (6.87%)
+  neighbour pairs sampled  : 980669 / 1230904
+
+=== Titan01 flowwalker EE zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00513792 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:13931.876898 ms
+FW_SAMPLE_TIME_MS 13931.8769
+
+=== Titan01 flowwalker EE dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00580478 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:21786.751032 ms
+FW_SAMPLE_TIME_MS 21786.7510
+
+=== Titan01 ours WE_a1 wee_packed 3
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 17.42 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 14.268 ms
+  CUDA event elapsed       : 14.251 ms
+  logical throughput (evt) : 12.671 GSteps/s
+  recorded on a 1-hop nbr  : 8.161e+06 (4.52%)
+  neighbour pairs sampled  : 640796 / 1230904
+
+=== Titan01 flowwalker WE_a1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00475192 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:83562.542915 ms
+FW_SAMPLE_TIME_MS 83562.5429
+
+=== Titan01 flowwalker WE_a1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00521708 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:135424.119949 ms
+FW_SAMPLE_TIME_MS 135424.1199
+
+=== Titan01 ours a-1 wee_packed 3
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=-1  w(e)=1  gamma=1 (uniform)
+  alias tables built in 14.51 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 9.941 ms
+  CUDA event elapsed       : 9.931 ms
+  logical throughput (evt) : 18.183 GSteps/s
+  recorded on a 1-hop nbr  : 2.888e+07 (15.99%)
+  neighbour pairs sampled  : 777730 / 1230904
+
+=== Titan01 flowwalker a-1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00519204 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:1681.947947 ms
+FW_SAMPLE_TIME_MS 1681.9479
+
+=== Titan01 flowwalker a-1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00564289 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:405.188084 ms
+FW_SAMPLE_TIME_MS 405.1881
+
+=== Titan01 ours edvw_deg1 wee_packed 3
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=0  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 23.37 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 61.313 ms
+  CUDA event elapsed       : 61.303 ms
+  logical throughput (evt) : 2.946 GSteps/s
+  recorded on a 1-hop nbr  : 1.304e+07 (7.22%)
+  neighbour pairs sampled  : 974806 / 1230904
+  exact-scan fallbacks     : 212711 (1.18e-03 of steps)
+
+=== Titan01 flowwalker edvw_deg1 zprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00727391 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:10440.111160 ms
+FW_SAMPLE_TIME_MS 10440.1112
+
+=== Titan01 flowwalker edvw_deg1 dprs 3
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00605297 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:16063.764811 ms
+FW_SAMPLE_TIME_MS 16063.7648
+
+=== Titan01 ours edvw_deg-2_a1 wee_packed 3
+Loading wee/data/Titan01.hgr ...
+  94050 vertices, 127085 hyperedges, 414259 pins, max |e| = 55083, 1-hop pairs 1230904
+  32 net(s) with |e| > 256 excluded from 1-hop lists
+  kernel: packed alias tables, small-scan 0
+  model: alpha=1  w(e)=1  gamma=|E(u)|^b
+  alias tables built in 28.30 ms (host)
+
+Weighted walk: steps=30 walkers=64 restart=0.000 repeats=1 seed=45
+  wall time (timed workflow): 17.219 ms
+  CUDA event elapsed       : 17.206 ms
+  logical throughput (evt) : 10.495 GSteps/s
+  recorded on a 1-hop nbr  : 6.486e+06 (3.59%)
+  neighbour pairs sampled  : 624443 / 1230904
+  exact-scan fallbacks     : 40771 (2.26e-04 of steps)
+

@@ -1,0 +1,84 @@
+=== ibm01
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:26863 Expected edge count: 101132
+Graph load (success): 26863 verts, 101132 edges 0.000494003 second(s)
+Read Graph!
+Max degree: 42, idx: 17221
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:225.118876 ms
+FW_SAMPLE_TIME_MS 225.1189
+Total sampled vertex: 48967680
+Total sampled edge: 287040628,throughput: 1275062.463589 edges per s
+
+=== ibm02
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:39185 Expected edge count: 162398
+Graph load (success): 39185 verts, 162398 edges 0.00152993 second(s)
+Read Graph!
+Max degree: 134, idx: 32844
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:353.254080 ms
+FW_SAMPLE_TIME_MS 353.2541
+Total sampled vertex: 75267840
+Total sampled edge: 619719153,throughput: 1754315.628338 edges per s
+
+=== ibm03
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:50537 Expected edge count: 187146
+Graph load (success): 50537 verts, 187146 edges 0.00169086 second(s)
+Read Graph!
+Max degree: 100, idx: 5575
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:421.147823 ms
+FW_SAMPLE_TIME_MS 421.1478
+Total sampled vertex: 88842240
+Total sampled edge: 573382055,throughput: 1361474.577884 edges per s
+
+=== Titan01
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:221135 Expected edge count: 828518
+Graph load (success): 221135 verts, 828518 edges 0.00645089 second(s)
+Read Graph!
+Max degree: 55083, idx: 102505
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:13487.961054 ms
+FW_SAMPLE_TIME_MS 13487.9611
+Total sampled vertex: 361152000
+Total sampled edge: 1390884959906,throughput: 103120475.685920 edges per s
+
+=== Titan02
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:217595 Expected edge count: 906362
+Graph load (success): 217595 verts, 906362 edges 0.00716496 second(s)
+Read Graph!
+Max degree: 62511, idx: 99682
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:24851.835012 ms
+FW_SAMPLE_TIME_MS 24851.8350
+Total sampled vertex: 354393600
+Total sampled edge: 2604854855353,throughput: 104815393.070553 edges per s
+
+=== Titan03
+
+---------------------------------------------------------------------------------------------------------
+Vertex count:184803 Expected edge count: 1007822
+Graph load (success): 184803 verts, 1007822 edges 0.00862193 second(s)
+Read Graph!
+Max degree: 49120, idx: 168060
+flowwalker/src/walk.cu:531 HOST: walk_test
+========start timing
+flowwalker/src/walk.cu:570 HOST: grid:320,block:512,sampling time:9185.122967 ms
+FW_SAMPLE_TIME_MS 9185.1230
+Total sampled vertex: 353187840
+Total sampled edge: 897947363552,throughput: 97761060.663091 edges per s
+

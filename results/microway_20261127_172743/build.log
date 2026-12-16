@@ -1,0 +1,2 @@
+nvcc -std=c++14 -O3 -arch=sm_70 -Iinclude src/main.cu -o ee_walk
+nvcc -std=c++17 -O3 -arch=sm_70 -Iinclude src/main_weighted.cu -o wee_walk
